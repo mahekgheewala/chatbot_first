@@ -1,0 +1,111 @@
+{
+  "timestamp": "2026-01-06T17:46:04.169708",
+  "all_passed": true,
+  "checks": [
+    {
+      "name": "FAISS Library",
+      "status": "PASS",
+      "version": "1.13.2"
+    },
+    {
+      "name": "FAISS Index exists",
+      "status": "PASS",
+      "details": "data/scraped/faiss_index.bin (0.04 MB)"
+    },
+    {
+      "name": "Chunk ID Mapping exists",
+      "status": "PASS",
+      "details": "data/scraped/chunk_id_mapping.json (0.00 MB)"
+    },
+    {
+      "name": "Chunks Data exists",
+      "status": "PASS",
+      "details": "data/scraped/chunks.json (0.02 MB)"
+    },
+    {
+      "name": "Embeddings exists",
+      "status": "PASS",
+      "details": "data/scraped/embeddings.json (0.34 MB)"
+    },
+    {
+      "name": "Embedding Metadata exists",
+      "status": "PASS",
+      "details": "data/scraped/embedding_metadata.json (0.00 MB)"
+    },
+    {
+      "name": "Search Engine Info exists",
+      "status": "PASS",
+      "details": "data/scraped/search_engine_info.json (0.00 MB)"
+    },
+    {
+      "name": "Index loads successfully",
+      "status": "PASS",
+      "details": "28 vectors loaded"
+    },
+    {
+      "name": "Index has correct dimension",
+      "status": "PASS",
+      "details": "Dimension: 384"
+    },
+    {
+      "name": "Index search works",
+      "status": "PASS",
+      "details": "Retrieved 5 results"
+    },
+    {
+      "name": "Mapping loads successfully",
+      "status": "PASS",
+      "details": "28 chunk IDs"
+    },
+    {
+      "name": "Mapping has all chunk IDs",
+      "status": "PASS",
+      "details": "Chunks: 28/28"
+    },
+    {
+      "name": "Mapping has correct format",
+      "status": "PASS",
+      "details": "All keys/values are strings"
+    },
+    {
+      "name": "Chunks data loads",
+      "status": "PASS",
+      "details": "28 chunks loaded"
+    },
+    {
+      "name": "Chunks have required fields",
+      "status": "PASS",
+      "details": "Fields: ['chunk_id', 'chunk_text', 'page_url', 'section_heading']"
+    },
+    {
+      "name": "Embeddings load successfully",
+      "status": "PASS",
+      "details": "28 embeddings"
+    },
+    {
+      "name": "All embeddings have 384 dimensions",
+      "status": "PASS",
+      "details": "Dimensions found: {384}"
+    },
+    {
+      "name": "All chunks have embeddings",
+      "status": "PASS",
+      "details": "28/28 chunks"
+    },
+    {
+      "name": "Search engine info present",
+      "status": "PASS",
+      "details": "Status: ready"
+    },
+    {
+      "name": "Engine status is ready",
+      "status": "PASS",
+      "details": "Current status: ready"
+    },
+    {
+      "name": "All required files present",
+      "status": "PASS",
+      "details": "data/scraped/ organized correctly"
+    }
+  ]
+}

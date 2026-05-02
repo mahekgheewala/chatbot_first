@@ -1,0 +1,14 @@
+{
+  "timestamp": "2026-01-16T17:04:30.782757",
+  "model_name": "all-MiniLM-L6-v2",
+  "embedding_dimension": 384,
+  "total_chunks": 44,
+  "chunks_with_embeddings": 44,
+  "pages_processed": 13,
+  "sample_chunk": {
+    "id": "_Top_Threats_In_The_W_0",
+    "text_length": 1269,
+    "token_count": 222,
+    "embedding_length": 384
+  }
+}

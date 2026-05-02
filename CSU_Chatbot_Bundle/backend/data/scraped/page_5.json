@@ -1,0 +1,61 @@
+{
+  "url": "/portfolio",
+  "title": "Case Studies | IntelliTech Security Solutions",
+  "sections": [
+    {
+      "heading": "Customer Success Stories",
+      "level": "h1",
+      "content": [
+        {
+          "type": "text",
+          "text": "See how IntelliTech has helped organizations strengthen their security posture and achieve compliance."
+        }
+      ]
+    },
+    {
+      "heading": "Case Study: Financial Services Incident Response",
+      "level": "h2",
+      "content": [
+        {
+          "type": "text",
+          "text": "Organization: Fortune 500 Financial Institution"
+        },
+        {
+          "type": "text",
+          "text": "Challenge: Detected suspicious activity on critical systems, needed rapid investigation and containment."
+        },
+        {
+          "type": "text",
+          "text": "Solution: IntelliTech's incident response team conducted 24-hour forensic investigation, contained breach, and implemented preventive measures."
+        },
+        {
+          "type": "text",
+          "text": "Result: Breach contained within 4 hours, zero data loss, regulatory compliance maintained."
+        }
+      ]
+    },
+    {
+      "heading": "Case Study: Healthcare Cloud Migration Security",
+      "level": "h2",
+      "content": [
+        {
+          "type": "text",
+          "text": "Organization: Large healthcare provider"
+        },
+        {
+          "type": "text",
+          "text": "Challenge: Migrating patient data to cloud while maintaining HIPAA compliance."
+        },
+        {
+          "type": "text",
+          "text": "Solution: IntelliTech designed and implemented comprehensive cloud security architecture with encryption, access controls, and monitoring."
+        },
+        {
+          "type": "text",
+          "text": "Result: Successful migration with 100% data protection, HIPAA certification achieved."
+        }
+      ]
+    }
+  ],
+  "images": []
+}

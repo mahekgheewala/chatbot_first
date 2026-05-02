@@ -1,0 +1,13 @@
+{
+  "total_queries": 2,
+  "successful_queries": 0,
+  "failed_queries": 0,
+  "success_rate": "0.0%",
+  "average_response_time": "0.00s",
+  "hallucination_rate": "0.0%",
+  "low_confidence_rate": "0.0%",
+  "error_breakdown": {
+    "timeout": 1
+  },
+  "timestamp": "2026-01-21T17:32:37.921246"
+}

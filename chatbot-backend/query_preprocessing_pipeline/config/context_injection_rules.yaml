@@ -1,0 +1,294 @@
+# Domain Context and Implicit Patterns for Context Injection
+# Used to enrich queries with context based on query type and implicit patterns
+
+context_injection_rules:
+  
+  # DOMAIN CONTEXT RULES
+  # What context should be added based on the type of query
+  domain_context:
+    
+    services_query:
+      keywords:
+        - "service"
+        - "offering"
+        - "solution"
+        - "product"
+        - "what do you do"
+        - "what you provide"
+      typical_interests:
+        - "service details"
+        - "features"
+        - "implementation"
+        - "pricing"
+        - "how to get started"
+      context_enhancement: "and what each service includes, implementation details, and how to get started"
+      example_enhancement: "What are CSU's services, what each includes, implementation options, and pricing?"
+    
+    contact_query:
+      keywords:
+        - "contact"
+        - "reach"
+        - "communication"
+        - "phone"
+        - "email"
+        - "how to contact"
+        - "get in touch"
+      typical_interests:
+        - "email address"
+        - "phone number"
+        - "office location"
+        - "support hours"
+        - "department contact"
+      context_enhancement: "including email, phone, office locations, support channels, and business hours"
+      example_enhancement: "What is CSU's contact information including email, phone, office locations, and support channels?"
+    
+    careers_query:
+      keywords:
+        - "career"
+        - "job"
+        - "position"
+        - "hiring"
+        - "employment"
+        - "work with us"
+        - "open position"
+      typical_interests:
+        - "available positions"
+        - "job requirements"
+        - "application process"
+        - "internship opportunities"
+        - "career development"
+      context_enhancement: "including available positions, requirements, application process, and internship opportunities"
+      example_enhancement: "What career opportunities, positions, requirements, and application process does CSU have?"
+    
+    internship_query:
+      keywords:
+        - "internship"
+        - "intern program"
+        - "trainee"
+        - "graduate program"
+        - "entry level"
+      typical_interests:
+        - "available programs"
+        - "eligibility"
+        - "duration"
+        - "application process"
+        - "what you'll learn"
+      context_enhancement: "including programs, eligibility, duration, application process, and learning outcomes"
+      example_enhancement: "What internship programs, requirements, duration, and application process does CSU offer?"
+    
+    pricing_query:
+      keywords:
+        - "pricing"
+        - "cost"
+        - "price"
+        - "fee"
+        - "how much"
+        - "expense"
+        - "budget"
+      typical_interests:
+        - "cost structure"
+        - "pricing tiers"
+        - "what's included"
+        - "quote request"
+      context_enhancement: "including cost structure, pricing options, what's included, and how to request a quote"
+      example_enhancement: "What is CSU's pricing structure, cost options, what's included, and how to get a quote?"
+    
+    application_query:
+      keywords:
+        - "apply"
+        - "application"
+        - "how to apply"
+        - "apply for"
+        - "application process"
+        - "submit application"
+      typical_interests:
+        - "process steps"
+        - "required documents"
+        - "deadlines"
+        - "eligibility"
+      context_enhancement: "including process steps, required documents, deadlines, and eligibility criteria"
+      example_enhancement: "What is the application process, requirements, deadlines, and eligibility for CSU's programs?"
+    
+    requirements_query:
+      keywords:
+        - "requirement"
+        - "eligibility"
+        - "prerequisite"
+        - "qualification"
+        - "what you need"
+      typical_interests:
+        - "skill requirements"
+        - "experience needed"
+        - "educational background"
+      context_enhancement: "including skills, experience, educational background, and qualifications needed"
+      example_enhancement: "What are the requirements, skills, experience, and qualifications for CSU's programs?"
+    
+    process_query:
+      keywords:
+        - "process"
+        - "how to"
+        - "steps"
+        - "procedure"
+        - "workflow"
+      typical_interests:
+        - "step by step"
+        - "timeline"
+        - "what happens next"
+      context_enhancement: "including detailed steps, timeline, and what to expect at each stage"
+      example_enhancement: "What is the process with step-by-step details, timeline, and what to expect?"
+    
+    timeline_query:
+      keywords:
+        - "how long"
+        - "duration"
+        - "timeline"
+        - "when"
+        - "how much time"
+      typical_interests:
+        - "project length"
+        - "delivery time"
+        - "schedule"
+      context_enhancement: "including duration, timeline, and important milestones"
+      example_enhancement: "What is the timeline, duration, and key milestones?"
+    
+    location_query:
+      keywords:
+        - "where"
+        - "location"
+        - "office"
+        - "located"
+        - "address"
+        - "city"
+      typical_interests:
+        - "office address"
+        - "multiple locations"
+        - "branch offices"
+        - "remote options"
+      context_enhancement: "including all office locations, addresses, and regional offices"
+      example_enhancement: "Where is CSU located? What are all the office locations and addresses?"
+  
+  # IMPLICIT CONTEXT PATTERNS
+  # Common short questions and what they implicitly mean
+  implicit_patterns:
+    
+    pattern_pricing:
+      triggers: ["pricing?", "cost?", "price?", "how much?", "fee?", "expensive?"]
+      implicit_meaning: "What is CSU's pricing for services and solutions?"
+      context_to_add: "pricing, cost structure, and pricing options"
+    
+    pattern_requirements:
+      triggers: ["requirements?", "qualifications?", "prerequisites?", "what do i need?"]
+      implicit_meaning: "What are the requirements, qualifications, and prerequisites?"
+      context_to_add: "requirements, qualifications, experience, and skills needed"
+    
+    pattern_application:
+      triggers: ["how to apply?", "apply?", "application?", "where to apply?", "apply for?"]
+      implicit_meaning: "What is the application process and how to apply?"
+      context_to_add: "application process, steps, requirements, and deadlines"
+    
+    pattern_eligibility:
+      triggers: ["eligible?", "eligibility?", "can i apply?", "am i eligible?", "qualify?"]
+      implicit_meaning: "What are the eligibility criteria and qualifications?"
+      context_to_add: "eligibility criteria, qualifications, and who can apply"
+    
+    pattern_process:
+      triggers: ["process?", "how does it work?", "how to?", "steps?", "procedure?"]
+      implicit_meaning: "What is the process or procedure?"
+      context_to_add: "detailed steps, procedure, and how it works"
+    
+    pattern_timeline:
+      triggers: ["how long?", "duration?", "timeline?", "how much time?", "when?"]
+      implicit_meaning: "What is the duration and timeline?"
+      context_to_add: "duration, timeline, and expected completion time"
+    
+    pattern_location:
+      triggers: ["where?", "location?", "address?", "office?", "located?", "city?"]
+      implicit_meaning: "Where is the location and what is the address?"
+      context_to_add: "location, address, and office information"
+    
+    pattern_contact:
+      triggers: ["who?", "contact person?", "reach?", "talk to someone?", "representative?"]
+      implicit_meaning: "Who can I contact and how to reach them?"
+      context_to_add: "contact information, department contacts, and who to reach"
+    
+    pattern_availability:
+      triggers: ["available?", "open?", "available now?", "start date?", "can we start?"]
+      implicit_meaning: "What is the availability and start date?"
+      context_to_add: "availability, start dates, and open slots"
+
+  # CONVERSATION CONTEXT DETECTION
+  # Rules for detecting if conversation context is relevant
+  conversation_context:
+    
+    # Topic keywords that should be maintained in conversation
+    topic_keywords:
+      services: ["service", "offering", "solution", "product", "provide", "include", "feature"]
+      careers: ["job", "career", "position", "hiring", "work", "employment", "internship"]
+      contact: ["contact", "reach", "phone", "email", "address", "location", "support"]
+      pricing: ["pricing", "cost", "price", "fee", "budget", "expensive"]
+      technical: ["cloud", "cybersecurity", "soc", "implementation", "integration", "security"]
+    
+    # Maximum age of conversation context (in minutes)
+    context_retention_minutes: 10
+    
+    # Maximum number of messages to keep in history
+    max_history_messages: 5
+    
+    # Topic change detection threshold
+    # If current query topic differs from history topic by >0.7, consider it a topic change
+    topic_change_threshold: 0.7
+    
+    # Minimum similarity to consider context relevant
+    context_relevance_threshold: 0.5
+
+# Context Merging Configuration
+context_merging:
+  
+  # Priority order when multiple contexts apply
+  priority_order:
+    1: "conversation_history"     # Most specific to current conversation
+    2: "implicit_pattern"         # Second priority (common meanings)
+    3: "domain_context"           # General domain knowledge
+  
+  # Length limits
+  max_query_length_chars: 200
+  max_query_length_words: 30
+  
+  # Redundancy rules
+  prevent_redundancy: true        # Don't add same words twice
+  remove_duplicate_phrases: true  # Remove repeated phrases
+  
+  # Natural language rules
+  maintain_natural_flow: true     # Ensure query reads naturally
+  prefer_conversation_specificity: true  # Keep conversation context specific
+
+# Context Validation Rules
+validation:
+  
+  # Relevance validation
+  relevance_checks:
+    - verify_topic_consistency   # Check if context matches topic
+    - verify_no_contradiction    # Check if context contradicts query
+    - verify_intent_preserved    # Check if intent stays same
+  
+  # Length validation
+  min_words_with_context: 5
+  max_words_with_context: 30
+  max_chars_with_context: 200
+  
+  # Quality checks
+  check_grammatical_flow: true
+  check_csu_context_preserved: true
+  check_no_over_contexting: true
+  
+  # Rejection criteria
+  reject_if_would_exceed_max_length: true
+  reject_if_topic_mismatch_high: true  # If mismatch > 0.6, reject
+  reject_if_contradicts_query: true
+
+# Performance Configuration
+performance:
+  max_context_lookup_ms: 50
+  max_context_injection_ms: 100
+  max_merging_ms: 50
+  total_budget_ms: 200

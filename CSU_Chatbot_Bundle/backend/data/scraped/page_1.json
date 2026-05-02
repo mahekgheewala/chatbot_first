@@ -1,0 +1,69 @@
+{
+  "url": "/",
+  "title": "Cybersecurity Umbrella | Secure Today. Lead Tomorrow.",
+  "sections": [
+    {
+      "heading": "Hero Section",
+      "level": "h1",
+      "content": [
+        {
+          "type": "text",
+          "text": "Enterprise Cybersecurity Solutions for the Digital Age"
+        },
+        {
+          "type": "text",
+          "text": "Protect your organization with IntelliTech's comprehensive cybersecurity umbrella. We provide multi-layered defense strategies, advanced threat detection, and 24/7 SOC monitoring."
+        }
+      ]
+    },
+    {
+      "heading": "Core Security Services",
+      "level": "h2",
+      "content": [
+        {
+          "type": "list",
+          "items": [
+            "Vulnerability Assessment & Penetration Testing",
+            "Network Security & Intrusion Detection",
+            "Endpoint Protection & Response",
+            "Cloud Security & Data Protection",
+            "Incident Response & Forensics",
+            "Security Awareness Training"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Why Choose Cybersecurity Umbrella",
+      "level": "h2",
+      "content": [
+        {
+          "type": "text",
+          "text": "24/7 Security Operations Center (SOC) with AI-powered threat detection and response"
+        },
+        {
+          "type": "text",
+          "text": "Industry-certified security experts with average 15+ years experience"
+        },
+        {
+          "type": "text",
+          "text": "Compliance expertise: ISO 27001, NIST, GDPR, HIPAA, PCI DSS"
+        },
+        {
+          "type": "text",
+          "text": "Customized security frameworks tailored to your industry and risk profile"
+        }
+      ]
+    }
+  ],
+  "images": [
+    {
+      "url": "https://images.unsplash.com/photo-1550439062-2ab7090c9e0d?w=600",
+      "alt_text": "Cybersecurity network visualization with digital threat detection"
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1563206772-641cda62f4f1?w=600",
+      "alt_text": "SOC team monitoring multiple security screens in real-time"
+    }
+  ]
+}

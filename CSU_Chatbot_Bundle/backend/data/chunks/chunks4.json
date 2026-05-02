@@ -1,0 +1,560 @@
+{
+  "chunk_001": {
+    "chunk_id": "chunk_001",
+    "text": "Welcome to Cybersecurity Umbrella. Secure Today. Lead Tomorrow. Trusted for Cyber Resilience. Our vision is to become a global leader in cybersecurity innovation, empowering enterprises, governments, educators, and digital organizations with secure, intelligent, and scalable platforms.",
+    "source": "HeroSection.tsx",
+    "section": "Home - Hero Section",
+    "page_title": "Cybersecurity Umbrella - Home",
+    "char_count": 289,
+    "word_count": 40
+  },
+  "chunk_002": {
+    "chunk_id": "chunk_002",
+    "text": "Top Threats In The World. Stay ahead of emerging cybersecurity challenges with our comprehensive analysis of the most critical threats facing organizations in 2025.\n\n1. AI-Driven Malware: Advanced AI-powered malware that can adapt and evolve in real-time, making traditional detection methods ineffective.\n2. Ransomware-as-a-Service: Sophisticated ransomware platforms sold to cybercriminals, making advanced attacks accessible to non-technical threat actors.\n3. Insider Threats: Malicious or negligent actions by employees, contractors, or partners with authorized access to systems.",
+    "source": "TopThreatsSection.tsx",
+    "section": "Home - Top Threats In The World",
+    "page_title": "Cybersecurity Umbrella - Home",
+    "char_count": 573,
+    "word_count": 79
+  },
+  "chunk_003": {
+    "chunk_id": "chunk_003",
+    "text": "4. Supply Chain Attacks: Gartner predicts that by 2025, 45% of organizations will face supply chain attacks. Limited visibility into supplier security and growing system interdependencies make these threats more severe.\n5. Social Engineering using Deepfake: In 2025, social engineering, powered by generative AI, will be the top security threat. Attackers will go beyond phishing, using deepfake calls, SMS scams, and fake social media personas.\n6. Compliance Risk Exposure: Security non-compliance ranks among the top threats because it exposes critical gaps that attackers can easily exploit. Beyond regulatory penalties, it drives reputational and financial risks, making compliance a fundamental layer of business resilience and trust.",
+    "source": "TopThreatsSection.tsx",
+    "section": "Home - Top Threats In The World",
+    "page_title": "Cybersecurity Umbrella - Home",
+    "char_count": 685,
+    "word_count": 103
+  },
+  "chunk_004": {
+    "chunk_id": "chunk_004",
+    "text": "Cybersecurity has an effectiveness problem. Today, security isn't working for most organizations. Despite growing investments, breaches continue to appear in the headlines every day. We believe the cause of this paradox is because operationalizing security is too hard. Our company was built to make it work.\n\nKey Statistics:\n- Gartner forecasts that generative AI will play a role in 17% of cyberattacks and data breaches by 2027.\n- At the 2024 Annual Meeting on Cybersecurity, 71% of cyber leaders agreed that small organizations can't effectively manage increasing cyber risks.\n- 60% of organizations indicated that geopolitical conflicts have shaped their cybersecurity strategies.",
+    "source": "IndustriesTargeted.tsx",
+    "section": "Home - Cybersecurity Effectiveness",
+    "page_title": "Cybersecurity Umbrella - Home",
+    "char_count": 661,
+    "word_count": 99
+  },
+  "chunk_005": {
+    "chunk_id": "chunk_005",
+    "text": "Why Us? Simple, Smart, Reliable. We eliminate complexity, leverage smart AI-driven expertise, and provide a rock-solid, trusted partnership—backed by global experts.\n\nIndustries we serve:\n- Transportation & Logistics\n- Energy\n- Healthcare & Medical\n\nWe deliver breakthroughs with expertise, speed, and reliability.\n\nOur capabilities include:\n- Digital Product Development\n- AI Automation and Analytics\n- Cyber Forensic Investigation\n- Data Leakage Protection\n- IT Risk Management",
+    "source": "WhyUsSection.tsx",
+    "section": "Home - Why Us",
+    "page_title": "Cybersecurity Umbrella - Home",
+    "char_count": 474,
+    "word_count": 63
+  },
+  "chunk_006": {
+    "chunk_id": "chunk_006",
+    "text": "We offer Core security services. Comprehensive cybersecurity solutions designed to protect your organization's digital assets and infrastructure.\n\n01. Advisory & Assurance: We help organizations build strong cybersecurity foundations through expert advisory, robust governance, and practical controls. From preventing data leaks to ensuring backup readiness and compliance, we enable continuous improvement through policy guidance, risk tracking, and a clear maturity roadmap.\n\n02. Assessment & Review: Our assessments identify security gaps across mobile apps, cloud environments, and APIs. By aligning with risk tolerance and business goals, we strengthen defenses against evolving threats like phishing and smishing through structured reviews and architectural best practices.",
+    "source": "CoreSecurityServices.tsx",
+    "section": "Home - Core Security Services",
+    "page_title": "Cybersecurity Umbrella - Home",
+    "char_count": 690,
+    "word_count": 95
+  },
+  "chunk_007": {
+    "chunk_id": "chunk_007",
+    "text": "03. Automation & Development: We drive intelligent security transformation through AI, automation, and secure development practices. Our custom solutions offer speed, scalability, and resilience, empowering organizations to adapt rapidly to changing threat landscapes.\n\n04. Cyber-SOC: Our modern Cyber-SOC integrates endpoint, cloud, and network security with real-time monitoring, patching, and threat intelligence. We detect, triage, and respond to threats, including zero-day exploits, through a proactive, technology-driven approach.\n\n05. Training & Awareness: We cultivate a security-first culture through phishing simulations, targeted training, and timely insights. With continuous reporting and threat intelligence updates, we empower employees and stakeholders to stay alert and informed.",
+    "source": "CoreSecurityServices.tsx",
+    "section": "Home - Core Security Services",
+    "page_title": "Cybersecurity Umbrella - Home",
+    "char_count": 725,
+    "word_count": 97
+  },
+  "chunk_008": {
+    "chunk_id": "chunk_008",
+    "text": "Our Products. Discover innovative solutions that empower your business with cutting-edge technology and intelligent automation designed for tomorrow's challenges.\n\nCXO MAP: A web/native platform that automates security audits with AI-driven precision—boosting efficiency by up to 90% and supporting real-time oversight through a dynamic CISO dashboard.\n\nCXO RISK: Advanced risk assessment and management platform that identifies vulnerabilities and provides comprehensive risk analysis.\n\nCXO TRAINING: Integrated cyber defense training ecosystem that empowers your team with cutting-edge security awareness and skills development.\n\nSOC CENTRAL: World's most intelligent SOC platform for centralized security operations, threat detection, and incident response.",
+    "source": "ProductSection.tsx",
+    "section": "Home - Products Overview",
+    "page_title": "Cybersecurity Umbrella - Home",
+    "char_count": 714,
+    "word_count": 97
+  },
+  "chunk_009": {
+    "chunk_id": "chunk_009",
+    "text": "Global Certifications - Trusted & Certified. Internationally recognized certifications that demonstrate our commitment to excellence in cybersecurity and quality management.\n\nAt Cybersecurity Umbrella, we deliver enterprise-grade security solutions backed by global standards. Our ISO 27001-certified information security and ISO 9001-certified quality management systems ensure your organization stays protected, compliant, and ahead of emerging threats while maintaining the highest standards of excellence.\n\nKey Benefits:\n- Enterprise Security Standards\n- Global Compliance\n- Quality Assurance\n- Risk Management\n\nGlobally certified in security and quality, we ensure trust and efficiency. Stay secure, agile, and prepared for the digital future with our certified solutions.\n\nTrust Indicators: Globally Recognized, Industry Standard, Enterprise Ready.",
+    "source": "CertificationSection.tsx",
+    "section": "Home - Global Certifications",
+    "page_title": "Cybersecurity Umbrella - Home",
+    "char_count": 780,
+    "word_count": 100
+  },
+  "chunk_010": {
+    "chunk_id": "chunk_010",
+    "text": "Frequently Asked Questions (Home Page):\n\nQ: What is a cybersecurity company, and why do you need one?\nA: A cybersecurity company protects your data, systems, and networks from threats like hacking and ransomware. It helps ensure your business stays secure, compliant, and resilient.\n\nQ: What services does Cybersecurity Umbrella provide?\nA: We offer end-to-end cybersecurity services, including audits, risk management, testing, automation, 24/7 SOC, and training.\n\nQ: What products does Cybersecurity Umbrella offer?\nA: Our products include the Gap Analysis, Risk App, DLP App, Training Portal, Gap Analysis Autofill, MeetingMind, Executive Summarizer, Bank Clearance Platform, Cybersecurity Insight Dashboard, EcoLens, and PhishShield—built to automate security workflows, enhance compliance, and prevent threats using AI.",
+    "source": "FAQSection.tsx",
+    "section": "Home - FAQ",
+    "page_title": "Cybersecurity Umbrella - Home",
+    "char_count": 712,
+    "word_count": 103
+  },
+  "chunk_011": {
+    "chunk_id": "chunk_011",
+    "text": "Q: How can I protect my business from cyberattacks?\nA: Start with assessments, testing, employee training, and DLP. Build or outsource a SOC to ensure active monitoring and response.\n\nQ: What's the best way to prevent data breaches?\nA: Use access controls, encryption, DLP, and employee training. Regular audits and AI-driven tools help close compliance gaps.\n\nQ: Can I see a cybersecurity demo or real-life case study?\nA: Yes. We offer product demos and real-world case studies showing how we improve security, compliance, and cost-efficiency.\n\nQ: What kind of cybersecurity support do you provide?\nA: We provide 24/7 SOC, incident response, training, and regular executive briefings to keep your business protected and informed.",
+    "source": "FAQSection.tsx",
+    "section": "Home - FAQ",
+    "page_title": "Cybersecurity Umbrella - Home",
+    "char_count": 698,
+    "word_count": 109
+  },
+  "chunk_012": {
+    "chunk_id": "chunk_012",
+    "text": "About Cybersecurity Umbrella. Leading cybersecurity solutions provider protecting enterprises globally.\n\nOur Mission: To provide comprehensive cybersecurity solutions that enable businesses to operate securely and confidently in the digital age. We believe that advanced security shouldn't be complex – it should be simple, smart, and reliable for every organization.\n\nCompany Highlights:\n- Global Presence: 500+ enterprise clients across the globe with offices in Toronto and Surat.\n- Industry Expertise: 400+ certified security professionals with average 15+ years experience.\n- Proven Results: 99.99% threat detection accuracy with $500M+ in protected assets.\n- 24/7 Operations: Round-the-clock Security Operations Center with 15+ industry certifications.",
+    "source": "AboutPage.tsx",
+    "section": "About - Overview and Mission",
+    "page_title": "About Cybersecurity Umbrella",
+    "char_count": 713,
+    "word_count": 95
+  },
+  "chunk_013": {
+    "chunk_id": "chunk_013",
+    "text": "By The Numbers:\n- 500+ Enterprise Clients\n- 400+ Security Professionals\n- 99.99% Detection Accuracy\n- 20+ Years Experience\n\nOur Team: Industry veterans with deep expertise in network security, cloud security, incident response, forensics, and compliance. Our team brings decades of combined experience from leading cybersecurity firms and government agencies, dedicated to protecting your organization's digital assets.\n\nCore Competencies:\n- Network Security Architecture\n- Cloud Infrastructure Protection\n- Incident Response & Forensics\n- Regulatory Compliance\n- Threat Intelligence\n- Risk Management",
+    "source": "AboutPage.tsx",
+    "section": "About - Stats and Team",
+    "page_title": "About Cybersecurity Umbrella",
+    "char_count": 571,
+    "word_count": 72
+  },
+  "chunk_014": {
+    "chunk_id": "chunk_014",
+    "text": "Global Certifications:\n- ISO 27001: Information Security Management System certification demonstrating our commitment to information security.\n- ISO 9001: Quality Management System certification ensuring consistent delivery of high-quality services.\n\nOur Vision: To become a global leader in cybersecurity innovation, empowering enterprises, governments, educators, and digital organizations with secure, intelligent, and scalable platforms that enable them to thrive in an increasingly connected world.",
+    "source": "AboutPage.tsx",
+    "section": "About - Certifications and Vision",
+    "page_title": "About Cybersecurity Umbrella",
+    "char_count": 464,
+    "word_count": 60
+  },
+  "chunk_015": {
+    "chunk_id": "chunk_015",
+    "text": "Our Products. A comprehensive suite of cybersecurity tools designed to protect, manage, and empower your organization.\n\nCXO MAP: Automated platform for managing complex security audits and gap analysis.\n\nCXO RISK: Business-driven cyber security risk management program and assessment tool.\n\nCXO TRAINING: Integrated cyber defense ecosystem for training and awareness.\n\nSOC CENTRAL: World's most intelligent SOC platform for centralized security operations.",
+    "source": "ProductPage.tsx",
+    "section": "Products - Overview",
+    "page_title": "Our Products",
+    "char_count": 454,
+    "word_count": 61
+  },
+  "chunk_016": {
+    "chunk_id": "chunk_016",
+    "text": "CXO MAP - Gap Analysis Platform. See the Unseen: The Stakes Of Information Security Programs Have Never Been Greater. Save your 1–3 months by implementing our CXO MAP tool and experience incremental value from your initial security strategy.\n\nSimplifying Audits with Unified Precision. Features:\n- Assess your security requirements: Define scope, boundaries, and IT plans with an IT Security Gap Assessment to establish a strong program foundation.\n- Perform an audit program: Evaluate current security capabilities and uncover vulnerabilities through an Information Security Gap Analysis.\n- Develop initiatives and plan for the transition: Prioritize initiatives by cost, effort, and business goals; finalize the 3–5 year roadmap using ISO 27001 Gap Assessment standards.\n- Communicate and Implement: Share audit reports with executive summaries to support stakeholders and ensure Compliance Gap Analysis is effectively presented.",
+    "source": "CXOMapPage.tsx",
+    "section": "CXO MAP - Features",
+    "page_title": "CXO MAP - Gap Analysis",
+    "char_count": 871,
+    "word_count": 127
+  },
+  "chunk_017": {
+    "chunk_id": "chunk_017",
+    "text": "Evolve Smart, Avoid Breach Risk. To address evolving challenges, we built an audit and compliance solution offering a holistic, real-time, and business-aligned security view. The app automates up to 90% of audit tasks, ensuring easy compliance with ISO 27001 Gap Assessment and Compliance Gap Analysis.\n\nTestimonial: Using Gap App has made our security audits so much easier. It highlights hidden gaps, simplifies compliance with ISO 27001, and gives our team confidence we're staying ahead of risks.\n\nTrusted by leading organizations: IBM, VMware, Splunk, Kaspersky, OCE, Orion, Flipp, Zartek, UPL.",
+    "source": "CXOMapPage.tsx",
+    "section": "CXO MAP - Value Proposition",
+    "page_title": "CXO MAP - Gap Analysis",
+    "char_count": 588,
+    "word_count": 89
+  },
+  "chunk_018": {
+    "chunk_id": "chunk_018",
+    "text": "CXO MAP FAQ:\n\nQ: What is a Cyber Security Gap Analysis?\nA: A Cyber Security Gap Analysis identifies vulnerabilities in your organization's security measures by comparing current practices with industry standards to ensure optimal protection.\n\nQ: Why is an IT Security Gap Assessment important?\nA: An IT Security Gap Assessment helps identify weaknesses in your IT systems and infrastructure, ensuring you address potential risks before they impact your business.\n\nQ: How does an Information Security Gap Analysis benefit businesses?\nA: An Information Security Gap Analysis highlights areas where your security practices are lacking, allowing you to make necessary adjustments to enhance overall security.\n\nQ: What is an ISO 27001 Gap Assessment?\nA: An ISO 27001 Gap Assessment evaluates your association's compliance with ISO 27001 norms for information security, relating areas for enhancement to meet instrument conditions.",
+    "source": "CXOMapPage.tsx",
+    "section": "CXO MAP - FAQ",
+    "page_title": "CXO MAP - Gap Analysis",
+    "char_count": 849,
+    "word_count": 121
+  },
+  "chunk_019": {
+    "chunk_id": "chunk_019",
+    "text": "Q: How often should a Compliance Gap Analysis be done?\nA: A Compliance Gap Analysis should be done annually or whenever there are significant changes in regulations, ensuring your organization remains compliant.\n\nQ: Can CXO MAP help with Cyber Security Gap Analysis?\nA: Yes, CXO MAP helps automate and streamline Cyber Security Gap Analysis, making it easier to identify gaps, prioritize changes, and track security progress.",
+    "source": "CXOMapPage.tsx",
+    "section": "CXO MAP - FAQ",
+    "page_title": "CXO MAP - Gap Analysis",
+    "char_count": 416,
+    "word_count": 61
+  },
+  "chunk_020": {
+    "chunk_id": "chunk_020",
+    "text": "CXO TRAINING - Integrated Cyber Defense Ecosystem. A comprehensive platform uniting training, phishing simulations, threat intelligence, and analytics, empowering organizations to detect, prevent, and respond to evolving cyber threats through real-time insights and continuous awareness.\n\nNext-Gen Cyber Awareness Suite. A unified cybersecurity solution combining CISO training, threat intelligence, phishing simulations, and global research to strengthen organizational resilience.\n\nFeatures:\n- CISO-Ready Training Excellence: Empower leadership through real-world cybersecurity courses designed to enhance decision-making, governance, and incident response capabilities.\n- Realistic Phishing Defense Simulator: Deliver authentic phishing simulations that train employees to detect, report, and mitigate human-targeted cyber threats effectively.\n- Adaptive Threat Intelligence Engine: Gain real-time visibility into global attacks, threat actors, and trends through dynamic dashboards and tailored intelligence feeds.\n- Global Research, Actionable Insights: Leverage worldwide cyber threat research to predict risks early and translate intelligence into informed, defensive actions.",
+    "source": "CXOMap1Page.tsx",
+    "section": "CXO Training - Features",
+    "page_title": "CXO TRAINING",
+    "char_count": 1072,
+    "word_count": 133
+  },
+  "chunk_021": {
+    "chunk_id": "chunk_021",
+    "text": "Empowering Cyber Resilience Through Intelligence. A unified cybersecurity platform combining CISO training, global threat intelligence, and phishing simulations to empower teams with awareness, precision, and resilience, transforming human vulnerability into organizational strength.\n\nCXO Training FAQ:\n\nQ: What is the Cybersecurity Training and Awareness Tool?\nA: It's a purpose-built platform that trains employees to detect and stop phishing, smishing, and other human-targeted cyberattacks.\n\nQ: How is it different from other security awareness training tools?\nA: Unlike generic programs, it uses real-world attack simulations and adaptive learning to build lasting cyber defense habits.\n\nQ: What types of cyberattacks does it simulate?\nA: It replicates phishing, smishing, and quishing tactics based on the latest threat intelligence and real attack data.",
+    "source": "CXOMap1Page.tsx",
+    "section": "CXO Training - FAQ Part 1",
+    "page_title": "CXO TRAINING",
+    "char_count": 803,
+    "word_count": 109
+  },
+  "chunk_022": {
+    "chunk_id": "chunk_022",
+    "text": "Q: How does it reduce human error in cybersecurity?\nA: Through interactive, scenario-based exercises that turn every employee into a human firewall against breaches.\n\nQ: What kind of insights and reports does the platform provide?\nA: It delivers executive-grade dashboards, analytics, and monthly reports to track awareness and response performance.\n\nQ: Can the training program be customized?\nA: Yes, the cybersecurity training can be tailored by role, department, or risk profile for targeted learning.\n\nQ: Why is human-focused cybersecurity training essential today?\nA: Because most data breaches start with people, effective awareness training is the strongest first line of defense.",
+    "source": "CXOMap1Page.tsx",
+    "section": "CXO Training - FAQ Part 2",
+    "page_title": "CXO TRAINING",
+    "char_count": 654,
+    "word_count": 99
+  },
+  "chunk_023": {
+    "chunk_id": "chunk_023",
+    "text": "SOC CENTRAL - World's Most Intelligent SOC Platform. Empower your organization with next-gen threat detection, real-time monitoring, and automated response—built for the modern cyber battlefield. Centralized platform for managing security operations.\n\nUnified Cybersecurity Operations Dashboard. An integrated SOC platform combining SIEM, EDR, and MDM for unified visibility, automated threat detection, and efficient centralized security management.\n\nFeatures:\n- Unified Visibility: Consolidates multi-tool data into a single dashboard for faster incident response and real-time cybersecurity insights.\n- Intelligent Automation: Automates repetitive SOC tasks, improving accuracy and saving analyst time through AI-driven response actions.\n- Role-Based Control: Ensures governance with defined roles, Super Admin, Admin, and User, enhancing accountability and secure collaboration.\n- Data-Driven Insights: Transforms raw logs into actionable intelligence for predictive threat analysis and stronger organizational defense.",
+    "source": "CXOMap2Page.tsx",
+    "section": "SOC Central - Features",
+    "page_title": "SOC CENTRAL",
+    "char_count": 924,
+    "word_count": 121
+  },
+  "chunk_024": {
+    "chunk_id": "chunk_024",
+    "text": "Interactive Section: Empowering Teams to Act Faster. Experience cybersecurity without complexity where analytics, automation, and intelligence meet. SOC Central simplifies defense, giving your team complete control, faster response, and confidence against evolving digital threats.\n\nIn a world of escalating cyber risks, unified visibility and automation are the key to maintaining resilience, reducing downtime, and ensuring proactive protection.\n\nSOC Central FAQ:\n\nQ: What is SOC Central?\nA: SOC Central is an open-source SOC tool that integrates SIEM, MDM, and EDR capabilities for centralized security management.\n\nQ: How does this SOC tool improve security operations?\nA: It unifies monitoring, threat detection, and endpoint management to simplify and strengthen security operations.\n\nQ: What makes SOC Central different from other SIEM tools?\nA: Unlike traditional SIEM solutions, it combines SIEM, MDM, and EDR into a single platform with flexible deployment models and proxy support.",
+    "source": "CXOMap2Page.tsx",
+    "section": "SOC Central - FAQ Part 1",
+    "page_title": "SOC CENTRAL",
+    "char_count": 912,
+    "word_count": 131
+  },
+  "chunk_025": {
+    "chunk_id": "chunk_025",
+    "text": "Q: How does a SOC platform enhance threat detection and response?\nA: A SOC platform continuously monitors network traffic, analyzes security events, correlates threats, and automates response actions to quickly contain and mitigate security incidents.\n\nQ: What is the role of real-time monitoring in a SOC platform?\nA: Real-time monitoring enables immediate detection of security threats, allowing organizations to respond before attacks cause significant damage or data breaches.\n\nQ: Can a SOC platform help with compliance and reporting?\nA: Yes, SOC platforms provide comprehensive logging, audit trails, and automated reporting that help organizations meet compliance requirements and demonstrate security posture to stakeholders.\n\nQ: What makes a SOC platform intelligent and modern?\nA: Modern intelligent SOC platforms leverage AI, machine learning, threat intelligence, and automation to provide proactive threat hunting, predictive analytics, and automated incident response capabilities.",
+    "source": "CXOMap2Page.tsx",
+    "section": "SOC Central - FAQ Part 2",
+    "page_title": "SOC CENTRAL",
+    "char_count": 908,
+    "word_count": 125
+  },
+  "chunk_026": {
+    "chunk_id": "chunk_026",
+    "text": "CXO RISK - Build a Business-Driven Cyber Security Risk Management Program. Risk is inevitable, but unmanaged risk is dangerous. Many organizations struggle to align standard frameworks with their unique operations, often lacking a clear approach to define, measure, and prioritize IT risks.\n\nSimplifying Audits with Unified Precision. Save your 1-3 months by implementing our CXO MAP tool and experience incremental value from your initial security strategy.\n\nFeatures:\n- Unified Visibility: Access IT risks and cost data in one platform for faster, smarter decision-making.\n- Financial Insight: Translate cybersecurity risks into measurable business impact through cost modeling.\n- Governance Ready: Maintain compliance with ISO standards and regulatory benchmarks.\n- Automation Driven: Reduce manual workload with AI-powered analytics and automated reporting.",
+    "source": "CXOMap3Page.tsx",
+    "section": "CXO Risk - Features",
+    "page_title": "CXO RISK",
+    "char_count": 839,
+    "word_count": 117
+  },
+  "chunk_027": {
+    "chunk_id": "chunk_027",
+    "text": "Anticipate Risks Before They Grow. Empower your enterprise with proactive data-driven risk management that transforms uncertainty into clarity, ensuring seamless compliance and resilience against emerging cybersecurity threats.\n\nOur CXO Risk tool simplifies this process, helping you identify, assess, and track risks with clarity and control.\n\nCXO Risk FAQ:\n\nQ: What is Cyber Security Risk Management, and why is it important?\nA: Cyber Security Risk Management is the process of identifying, assessing, and mitigating threats to protect digital assets. Using advanced Risk Management Software ensures proactive defense against evolving cyber risks.\n\nQ: How does a Risk Register App improve risk visibility and control?\nA: A Risk Register App centralizes all identified risks, assigns owners, and tracks mitigation progress, making it easier for teams to manage threats in one place.",
+    "source": "CXOMap3Page.tsx",
+    "section": "CXO Risk - FAQ Part 1",
+    "page_title": "CXO RISK",
+    "char_count": 838,
+    "word_count": 120
+  },
+  "chunk_028": {
+    "chunk_id": "chunk_028",
+    "text": "Q: What are the benefits of using a Risk Management Tool over manual tracking?\nA: Unlike spreadsheets, a Risk Management Tool automates updates, supports data-driven risk management, and provides real-time analytics through a visual ISO Dashboard.\n\nQ: How does Risk Register Software enhance compliance and reporting?\nA: Our Risk Register Software integrates compliance and risk management standards like ISO 27001 and NIST, simplifying audits and policy tracking across departments.\n\nQ: What is the role of a Risk Assessment Tool in cyber defense?\nA: A Risk Assessment Tool evaluates the likelihood and impact of security threats, helping prioritize high-risk areas for faster mitigation and improved IT risk assessment.\n\nQ: How does the Risk Owner Assignment feature increases accountability?\nA: The Risk Owner Assignment feature designates specific responsibilities for each risk, ensuring transparency, accountability, and efficient risk resolution across teams.\n\nQ: What is an Enterprise Cyber Risk Platform, and how does it help organizations?\nA: An Enterprise Cyber Risk Platform unifies all risk management processes, from assessment to mitigation, into one secure, scalable solution for the modern enterprise.",
+    "source": "CXOMap3Page.tsx",
+    "section": "CXO Risk - FAQ Part 2",
+    "page_title": "CXO RISK",
+    "char_count": 1085,
+    "word_count": 155
+  },
+  "chunk_029": {
+    "chunk_id": "chunk_029",
+    "text": "Services - Comprehensive Software Solutions. From custom development to enterprise platforms, we deliver innovative solutions that drive business growth.\n\nStats:\n- 500+ Happy Clients\n- 1000+ Projects Delivered\n- 4.9/5 Client Rating\n- 99.9% Uptime SLA\n\nOrganizational Training & Awareness. Build a culture of security where every employee is a proactive defender.\n\nCybersecurity Awareness Training: Cybersecurity today is not just about security; it is about awareness. Studies show that most breaches begin with human error—misplaced clicks, weak passwords, or phishing attempts. Our training equips employees to recognize and prevent threats before they cause damage, turning your workforce into an active layer of protection. Through carefully designed modules, simulations, and practical guidance, employees learn how to identify risks, respond quickly, and contribute to a secure workplace.",
+    "source": "ServicesPage.tsx",
+    "section": "Services - Training & Awareness",
+    "page_title": "Services",
+    "char_count": 853,
+    "word_count": 118
+  },
+  "chunk_030": {
+    "chunk_id": "chunk_030",
+    "text": "Security Awareness Programs That Build Lasting Resilience. Technology alone cannot protect your organization if people are unprepared. Our programs go beyond one-time lectures or generic courses. They are built around real-world scenarios—phishing attempts, social engineering, and ransomware—that employees encounter daily. Interactive and industry-specific, these programs help teams gain knowledge and the confidence to apply it, making your organization more resilient to evolving threats. We regularly update content with the latest threat intelligence so training stays current and effective.\n\nEmployee Cybersecurity Training for Every Role. Every employee—from executives to interns—contributes to safeguarding data. We tailor training to roles and responsibilities: senior leaders learn strategic risk, compliance, and regulatory duties, while operational teams practice safe email, device, and data-handling routines. Remote and hybrid work patterns are addressed to keep users secure wherever they log in. The result: practical tools and awareness that reduce risk and support compliance across the organization.",
+    "source": "ServicesPage.tsx",
+    "section": "Services - Employee Training",
+    "page_title": "Services",
+    "char_count": 1004,
+    "word_count": 142
+  },
+  "chunk_031": {
+    "chunk_id": "chunk_031",
+    "text": "Why Awareness Training Matters for Business Success. Cybersecurity is a core business priority. A single mistake can expose sensitive data, trigger costly downtime, and erode customer trust. Investing in cybersecurity awareness training and structured programs reduces breach likelihood, supports regulatory requirements, and builds a culture of shared responsibility. When people understand the impact of their actions, they protect both company and customer data.\n\nBenefits:\n- Strengthens long-term resilience and security culture\n- Supports compliance with industry and regulatory standards\n- Improves client trust and brand reputation\n- Transforms employees into proactive defenders",
+    "source": "ServicesPage.tsx",
+    "section": "Services - Training Business Value",
+    "page_title": "Services",
+    "char_count": 651,
+    "word_count": 87
+  },
+  "chunk_032": {
+    "chunk_id": "chunk_032",
+    "text": "Our Core Services:\n\n1. Custom Software Solutions: Tailored applications built with cutting-edge technologies to solve your unique business challenges.\n   - Features: Full-stack Development, API Integration, Database Design, Cloud Architecture\n   - Benefits: Scalable solutions, Custom workflows, Integration ready, Future-proof technology\n   - Starting from $15,000\n\n2. Cybersecurity & Compliance: Comprehensive security audits, compliance frameworks, and protection against modern threats.\n   - Features: Security Audits, GDPR Compliance, Penetration Testing, Risk Assessment\n   - Benefits: Regulatory compliance, Threat protection, Security monitoring, Incident response\n   - Starting from $8,000",
+    "source": "ServicesPage.tsx",
+    "section": "Services - Core Services Part 1",
+    "page_title": "Services",
+    "char_count": 682,
+    "word_count": 86
+  },
+  "chunk_033": {
+    "chunk_id": "chunk_033",
+    "text": "3. Mobile & Web Apps: Cross-platform mobile and progressive web applications with exceptional user experiences.\n   - Features: iOS & Android, React Native, Progressive Web Apps, UI/UX Design\n   - Benefits: Cross-platform, Native performance, Offline capability, App store ready\n   - Starting from $12,000\n\n4. Enterprise SaaS Platforms: Scalable software-as-a-service platforms designed for enterprise-level performance.\n   - Features: Multi-tenant Architecture, Auto-scaling, Analytics Dashboard, Enterprise Integration\n   - Benefits: Enterprise-grade, Auto-scaling, Multi-tenant, Analytics included\n   - Starting from $25,000",
+    "source": "ServicesPage.tsx",
+    "section": "Services - Core Services Part 2",
+    "page_title": "Services",
+    "char_count": 609,
+    "word_count": 76
+  },
+  "chunk_034": {
+    "chunk_id": "chunk_034",
+    "text": "Our Development Process:\n\n01. Discovery & Planning: We analyze your requirements and create a comprehensive project roadmap.\n02. Design & Architecture: Our team designs the solution architecture and creates detailed wireframes.\n03. Development & Testing: We build your solution using agile methodology with continuous testing.\n04. Deployment & Support: We deploy your solution and provide ongoing maintenance and support.",
+    "source": "ServicesPage.tsx",
+    "section": "Services - Development Process",
+    "page_title": "Services",
+    "char_count": 408,
+    "word_count": 55
+  },
+  "chunk_035": {
+    "chunk_id": "chunk_035",
+    "text": "Cyber-SOC - Managed Detection and Response. Modern SOC integrating telemetry, automation, and expert analysts to detect, triage, and respond—fast.\n\nA modern Security Operations Center (SOC) is no longer a passive monitoring unit; it is the nerve center of organizational cyber defense. Threats evolve in scale and sophistication, and businesses require more than just alerts; they need actionable intelligence, real-time visibility, and precise response mechanisms.\n\nOur Cyber-SOC provides exactly that, blending expert analysts, advanced automation, and integrated SIEM solutions into a single operational ecosystem. At its foundation lies our proprietary platform that unifies security information and event management, threat intelligence, and automated escalation workflows. From interactive dashboards to seamless collaboration across Slack, Jira, email, and even toll-free voice calls, every element is designed for speed, accuracy, and resilience.",
+    "source": "CyberSOCPage.tsx",
+    "section": "Cyber-SOC - Overview",
+    "page_title": "Cyber-SOC",
+    "char_count": 869,
+    "word_count": 119
+  },
+  "chunk_036": {
+    "chunk_id": "chunk_036",
+    "text": "Cyber-SOC Metrics:\n- 24/7 Managed Coverage\n- <10m Mean Time To Detect\n- <30m Mean Time To Respond\n- 99.9% Uptime & SLA\n\nSub-Services:\n\n1. SIEM Monitoring & Threat Detection: We deploy and manage advanced SIEM solutions that deliver holistic monitoring across endpoints, cloud workloads, and on-premise assets. Our security information and event management framework correlates logs, flags anomalies, and detects emerging threats using behavior analytics and enriched intelligence. Through SIEM consulting services, we fine-tune rules, optimize alerts, and normalize data to minimize noise and maximize precision.\n\n2. Endpoint & Perimeter Monitoring: Using advanced EDR tools and perimeter defenses such as IDS/IPS and firewalls, we track ransomware attempts, privilege escalations, and zero-day exploits. Continuous oversight prevents lateral movement and keeps critical assets safe.",
+    "source": "CyberSOCPage.tsx",
+    "section": "Cyber-SOC - Sub-Services Part 1",
+    "page_title": "Cyber-SOC",
+    "char_count": 835,
+    "word_count": 116
+  },
+  "chunk_037": {
+    "chunk_id": "chunk_037",
+    "text": "3. SaaS & Cloud Security Monitoring: With businesses shifting to SaaS and multi-cloud environments, our SOC integrates directly into Microsoft 365, AWS, and Google Cloud. Unauthorized access attempts, misconfigurations, and shadow IT activities are flagged in real time and presented in a unified dashboard alongside on-prem events.\n\n4. Vulnerability & Patch Management: We deliver continuous vulnerability assessments and integrate results into remediation workflows. From network vulnerability assessments to patch validation, risks are prioritized based on severity and mapped to ticketing or patch systems for faster closure.\n\n5. Incident Response & Forensics: When threats escalate, our structured incident response playbooks ensure immediate containment. Alerts are escalated through Slack, Jira, or direct calls, enabling coordinated action. Beyond response, our digital forensics services investigate root causes through malware reverse engineering, memory analysis, and log correlation. Our cyber incident investigation framework provides detailed reports covering compromise points, attacker movements, and recovery paths. Comprehensive data breach analysis identifies stolen data, impacted systems, and compliance exposure.",
+    "source": "CyberSOCPage.tsx",
+    "section": "Cyber-SOC - Sub-Services Part 2",
+    "page_title": "Cyber-SOC",
+    "char_count": 1077,
+    "word_count": 148
+  },
+  "chunk_038": {
+    "chunk_id": "chunk_038",
+    "text": "6. Threat Intelligence Integration: We integrate global threat intelligence feeds, updating IOCs, attacker TTPs, and behavioral patterns in near real time. This ensures our SIEM solutions remain adaptive, closing visibility gaps before attackers exploit them.\n\n7. Security Reporting & Dashboards: Our executive dashboards translate technical events into meaningful insights. Analysts gain deep forensics visibility, while business leaders access concise reports on incident trends, exposure levels, and response metrics without technical complexity.",
+    "source": "CyberSOCPage.tsx",
+    "section": "Cyber-SOC - Sub-Services Part 3",
+    "page_title": "Cyber-SOC",
+    "char_count": 544,
+    "word_count": 72
+  },
+  "chunk_039": {
+    "chunk_id": "chunk_039",
+    "text": "Why Choose Our Cyber-SOC? Cyber threats today are adaptive, multi-stage, and designed to evade traditional detection. A fragmented approach is no longer sufficient. Our Cyber-SOC delivers a centralized, intelligence-driven environment where monitoring, investigation, and response are seamlessly connected.\n\nWith SIEM solutions enhanced by SIEM consulting services, organizations gain clarity, precision, and contextual defense. Meanwhile, our digital forensics services, cyber incident investigation, and data breach analysis ensure that no compromise goes undetected and every incident is resolved with speed and accuracy.\n\nAs your operations grow, our SOC scales offering both 24/7 coverage and co-managed models that strengthen your internal team. This isn't just security monitoring; it's a modern defense ecosystem designed for evolving threats.\n\nOperating Models:\n- 24/7 managed coverage with defined SLAs for detection and response.\n- Co-managed models that strengthen your internal team and processes.\n- Integrated collaboration via Slack, Jira, email, and toll-free voice calls.\n- Automated escalation workflows backed by playbooks and SOAR integrations.",
+    "source": "CyberSOCPage.tsx",
+    "section": "Cyber-SOC - Why Choose Us",
+    "page_title": "Cyber-SOC",
+    "char_count": 1059,
+    "word_count": 143
+  },
+  "chunk_040": {
+    "chunk_id": "chunk_040",
+    "text": "Core Capabilities of Cyber-SOC:\n- 24/7 Monitoring: Continuous visibility across endpoints, cloud, and network with enriched telemetry.\n- Threat Detection: Behavior analytics and IOC correlation to surface real incidents faster.\n- Incident Response: Playbooks and rapid containment to reduce dwell time and blast radius.\n- Automation: SOAR-driven enrichment, triage, and response to scale operations efficiently.\n- Cloud Security: Posture management, workload hardening, and identity protections across clouds.\n- Vulnerability & Patch: Risk-based prioritization and continuous remediation across your estate.",
+    "source": "CyberSOCPage.tsx",
+    "section": "Cyber-SOC - Core Capabilities",
+    "page_title": "Cyber-SOC",
+    "char_count": 586,
+    "word_count": 77
+  },
+  "chunk_041": {
+    "chunk_id": "chunk_041",
+    "text": "Assessment & Review - Know your exposure before attackers do. Proactive security evaluations that identify vulnerabilities before adversaries do, helping organizations close gaps and strengthen defenses with confidence.\n\nStats:\n- 500+ Security Assessments Completed\n- 99.2% Critical Vulnerabilities Found\n- 48hrs Average Report Delivery\n- 100% Compliance Success Rate\n\nWhy Assessment & Review Matters: Security weaknesses are often found after it's too late, when attackers have already exploited them. Potential impacts range from monetary losses to reputational harm and compliance violations. A proactive approach changes this narrative. Our Assessment & Review service delivers structured evaluations of networks, applications, infrastructure, and user behavior. Through a combination of automated tools and manual analysis, we simulate real-world tactics used by adversaries. From network penetration testing to application security code review, our assessments are aligned with frameworks such as OWASP, MITRE ATT&CK, and NIST.",
+    "source": "AssessmentReviewPage.tsx",
+    "section": "Assessment & Review - Overview",
+    "page_title": "Assessment & Review",
+    "char_count": 943,
+    "word_count": 128
+  },
+  "chunk_042": {
+    "chunk_id": "chunk_042",
+    "text": "Assessment Sub-Services:\n\n1. Penetration Testing Services: Our penetration testing services go beyond simple scanning to replicate real adversarial behavior. Certified professionals conduct simulated intrusions to identify exploitable weaknesses whether through misconfigurations, privilege escalation, or lateral movement. We also offer ethical hacking services using black-box, white-box, and grey-box testing to suit different business needs. The result is a clear, prioritized roadmap that highlights critical flaws and remediation steps. Frameworks: OWASP, MITRE ATT&CK, NIST.\n\n2. Network Penetration Testing: Securing the network perimeter is fundamental. Our network penetration testing examines internal and external environments, uncovering weak authentication, insecure protocols, misconfigured devices, and open ports. Internal testing highlights risks if an attacker bypasses defenses, while external testing replicates internet-facing threats. Together, these methods ensure lateral movement and unauthorized access are stopped before they begin. Frameworks: NIST, ISO 27001, MITRE ATT&CK.",
+    "source": "AssessmentReviewPage.tsx",
+    "section": "Assessment - Sub-Services Part 1",
+    "page_title": "Assessment & Review",
+    "char_count": 1018,
+    "word_count": 134
+  },
+  "chunk_043": {
+    "chunk_id": "chunk_043",
+    "text": "3. Vulnerability Assessment Services: Our vulnerability assessment services combine automated scans with manual validation to ensure accuracy. We identify CVEs, misconfigurations, insecure defaults, and architectural flaws. Continuous assessments are offered for dynamic environments such as hybrid clouds or DevOps pipelines, giving teams actionable insights to manage ever-shifting attack surfaces. Frameworks: CVE, CWE, CVSS, NIST.\n\n4. Network Vulnerability Assessment: A specialized layer of our service, network vulnerability assessment, reviews routers, switches, firewalls, wireless networks, and IoT endpoints. We check for configuration drift, outdated patches, weak encryption, unnecessary services, and default credentials. This ensures your infrastructure backbone is hardened and resilient. Frameworks: CIS Controls, NIST, ISO 27001.",
+    "source": "AssessmentReviewPage.tsx",
+    "section": "Assessment - Sub-Services Part 2",
+    "page_title": "Assessment & Review",
+    "char_count": 796,
+    "word_count": 103
+  },
+  "chunk_044": {
+    "chunk_id": "chunk_044",
+    "text": "5. Application Security Code Review: Applications are a primary attack vector. Our application security code review identifies logic flaws, insecure libraries, improper input handling, and weak API implementations. Using both automated static analysis and manual inspection, we uncover risks like SQL injection, cross-site scripting, and authentication weaknesses. The review is benchmarked against OWASP ASVS and SANS Top 25, ensuring best-practice alignment. Frameworks: OWASP ASVS, SANS Top 25, CWE.\n\n6. Software Code Vulnerability Assessment: For large or custom systems, our software code vulnerability assessment evaluates entire architectures. We ensure that modules interact securely, inputs are validated across layers, and sensitive operations are shielded from misuse. This service is particularly critical for organizations developing proprietary or regulated systems where compliance and resilience are non-negotiable. Frameworks: OWASP, NIST, ISO 27001, SOC2.",
+    "source": "AssessmentReviewPage.tsx",
+    "section": "Assessment - Sub-Services Part 3",
+    "page_title": "Assessment & Review",
+    "char_count": 920,
+    "word_count": 122
+  },
+  "chunk_045": {
+    "chunk_id": "chunk_045",
+    "text": "7. Simulated User Awareness Testing: Human behavior remains one of the weakest links. We simulate phishing, smishing, vishing, and quishing attacks to measure employee responses. Results such as click rates and reporting frequency help shape stronger awareness programs. Frameworks: NIST Cybersecurity Framework, ISO 27001.\n\n8. Cloud & Data Security Testing: Our reviews cover hybrid setups as well as cloud platforms, including AWS, Azure, and Google Cloud. Reviews include IAM roles, storage exposures, database security, and API audits. Misconfigured services, unencrypted data, and monitoring gaps are identified before they are exploited. Frameworks: CIS Controls, Cloud Security Alliance, NIST, SOC2.",
+    "source": "AssessmentReviewPage.tsx",
+    "section": "Assessment - Sub-Services Part 4",
+    "page_title": "Assessment & Review",
+    "char_count": 680,
+    "word_count": 94
+  },
+  "chunk_046": {
+    "chunk_id": "chunk_046",
+    "text": "Assessment & Review - Business Impact:\n\n- Proactive Risk Reduction: Regular penetration testing services and vulnerability assessment services allow organizations to identify and remediate flaws before attackers exploit them.\n- Compliance Alignment: Standards like ISO 27001, PCI-DSS, SOC2, and GDPR require ongoing validation through network vulnerability assessments and application security code reviews.\n- Improved Response Preparedness: Insights from software code vulnerability assessments and ethical hacking services enhance incident response strategies.\n- Executive Clarity: Findings are mapped to business risks, giving leadership the visibility they need for decision-making.\n- Development Security: By embedding application security code review and software code vulnerability assessment early in the pipeline, teams reduce downstream risk and technical debt.",
+    "source": "AssessmentReviewPage.tsx",
+    "section": "Assessment - Business Impact",
+    "page_title": "Assessment & Review",
+    "char_count": 834,
+    "word_count": 107
+  },
+  "chunk_047": {
+    "chunk_id": "chunk_047",
+    "text": "Organizational Training & Awareness - Turn your people into proactive defenders. Cybersecurity awareness training that empowers every role to recognize threats, respond quickly, and build a lasting culture of security.\n\nStats:\n- 95% Phishing Risk Reduction Potential\n- 10k+ Employees Trained\n- 4.9/5 Learner Satisfaction\n- 100% Role-Based Coverage\n\nWhy Awareness Training Matters: Most breaches begin with human error—misplaced clicks, weak passwords, or phishing emails. Our training equips employees with the skills to recognize and prevent threats before they cause damage, turning your workforce into an active layer of protection. We go beyond generic courses with real-world scenarios: phishing, social engineering, and ransomware incidents teams may face every day. Modules are interactive and updated regularly with current threat intelligence so learning stays relevant. Every role receives tailored guidance—from executive risk and compliance awareness to hands-on safe practices for email, device usage, and data handling across remote and hybrid work.",
+    "source": "OrganizationalTrainingPage.tsx",
+    "section": "Organizational Training - Overview",
+    "page_title": "Organizational Training & Awareness",
+    "char_count": 990,
+    "word_count": 137
+  },
+  "chunk_048": {
+    "chunk_id": "chunk_048",
+    "text": "Program Pillars:\n\n1. Awareness Foundations: Threat basics, Password hygiene, Safe browsing.\n2. Role-Based Learning: Exec briefings, Ops practices, Remote work safety.\n3. Hands-on Simulations: Phishing drills, Social engineering, Ransomware playbooks.\n4. Continuous Improvement: Metrics & reporting, Refresher cycles, Threat intel updates.\n\nBusiness Benefits:\n- Risk Reduction: Fewer incidents from human error and faster reporting.\n- Compliance Support: Aligns with industry and regulatory expectations.\n- Resilient Culture: Security becomes a shared responsibility across teams.",
+    "source": "OrganizationalTrainingPage.tsx",
+    "section": "Organizational Training - Program Pillars",
+    "page_title": "Organizational Training & Awareness",
+    "char_count": 562,
+    "word_count": 72
+  },
+  "chunk_049": {
+    "chunk_id": "chunk_049",
+    "text": "Research, Development & Automation - Turn innovation into secure automation.\n\nCybersecurity must evolve at the same pace as innovation. Attackers are leveraging artificial intelligence and automated exploitation to bypass static defenses, making reactive security insufficient. To keep ahead, organizations need systems that anticipate risks, adapt intelligently, and automate complex defenses.\n\nOur Research, Development & Automation service enables that capability. We merge domain-specific research with advanced engineering to deliver secure software development, adaptive threat detection, and custom security software solutions that reduce operational strain and improve visibility. Whether embedding application security development into DevOps, deploying autonomous detection agents, or automating compliance processes, we transform security challenges into scalable, future-ready tools.\n\nThrough AI, behavioral analytics, and enterprise process engineering, our team builds solutions that are reliable, regulatory-aligned, and resilient. Automation not only accelerates detection and response but also strengthens teams against the growing scale and complexity of threats.",
+    "source": "ResearchDevelopmentAutomationPage.tsx",
+    "section": "R&D Automation - Overview",
+    "page_title": "Research, Development & Automation",
+    "char_count": 1045,
+    "word_count": 135
+  },
+  "chunk_050": {
+    "chunk_id": "chunk_050",
+    "text": "R&D Automation Sub-Services:\n\n1. AI-driven DLP Solutions: We design intelligent Data Loss Prevention systems that use machine learning to recognize patterns, monitor data in motion, and prevent unauthorized sharing. By adapting to behavior and workflows, these solutions minimize false positives and ensure only the right access under the right conditions. This is vital for industries where a single breach can carry major legal and reputational costs.\n\n2. Awareness & Simulation Models: Human error is still a leading attack vector. We create automated phishing, smishing, and quishing simulations that adapt to user behavior. Unlike traditional static training, these tools deliver dynamic feedback, track performance over time, and help teams build a proactive security culture.\n\n3. Custom Security Automation Tools: Every enterprise has unique risks. Our team develops custom security software solutions and lightweight automation scripts aligned to your IT landscape. From log enrichment to threat intelligence correlation and incident response playbooks, these tools integrate directly with your SOC stack, reducing manual overhead and improving consistency.",
+    "source": "ResearchDevelopmentAutomationPage.tsx",
+    "section": "R&D Automation - Sub-Services Part 1",
+    "page_title": "Research, Development & Automation",
+    "char_count": 1065,
+    "word_count": 152
+  },
+  "chunk_051": {
+    "chunk_id": "chunk_051",
+    "text": "4. Research for Threat Detection: We conduct dedicated research into new attack patterns and convert insights into detection engines powered by AI. Using supervised and unsupervised learning, our systems identify anomalies such as lateral movement and credential theft threats that traditional rule-based systems miss.\n\n5. Automation Strategy Consulting: Deploying automation requires careful planning. Our consulting service evaluates readiness, tool selection, and governance, ensuring each automation aligns with compliance frameworks and operational maturity. From automated patching to access workflows, every action is traceable and defensible.\n\n6. Secure Software Development: The strongest protection comes when security is embedded at the design phase, not added as an afterthought. Our secure software development services integrate application security development best practices directly into your SDLC. We implement static and dynamic code analysis, dependency monitoring, and secure API/microservice architectures, balancing speed of delivery with resilience.",
+    "source": "ResearchDevelopmentAutomationPage.tsx",
+    "section": "R&D Automation - Sub-Services Part 2",
+    "page_title": "Research, Development & Automation",
+    "char_count": 1000,
+    "word_count": 134
+  },
+  "chunk_052": {
+    "chunk_id": "chunk_052",
+    "text": "R&D Automation Strategic Value. As cyber risks scale in speed and sophistication, organizations cannot depend on manual operations or outdated tools. Research, development, and automation deliver four key benefits:\n\n- Operational Agility: Automated tools respond in real time, improving efficiency without scaling headcount.\n- Accelerated Detection & Response: AI-driven agents reduce mean time to detect (MTTD) and mean time to respond (MTTR), cutting exposure windows.\n- Context-Driven Defense: Our custom security software solutions are designed around your unique infrastructure and processes, delivering stronger protection than off-the-shelf tools.\n- Regulatory Readiness: Continuous compliance monitoring and secure-by-design development help reduce violations and audit risks.",
+    "source": "ResearchDevelopmentAutomationPage.tsx",
+    "section": "R&D Automation - Strategic Value",
+    "page_title": "Research, Development & Automation",
+    "char_count": 737,
+    "word_count": 99
+  },
+  "chunk_053": {
+    "chunk_id": "chunk_053",
+    "text": "Contact Us - Talk to our security team. We respond within one business day. Share a few details and we'll take it from there.\n\nPhone Numbers:\n- Canada: +1-437-500-4194\n- India: +91-7096022911\n\nEmail:\n- support@cybersecurityumbrella.com\n- hr@cybersecurityumbrella.com\n\nOffices:\n\nCanada Office:\n1, Dundas Street West Suites 2500,\nToronto, ON, M5G 1Z3\n\nIndia Office:\n406, Manthan Apartment,\nAbove Central Bank of India,\nGujarat Gas Circle, Adajan,\nSurat- 395009\n\nService Interest Options: Advisory & Assurance, Assessment & Review, Innovation & Development, Cyber-SOC, Training & Awareness.\n\nResponse time: Typically within 24 hours on business days.\nConfidentiality: NDA available upon request.\nEngagements: Fixed-scope or retainer options.",
+    "source": "ContactPage.tsx",
+    "section": "Contact - Information",
+    "page_title": "Contact Us",
+    "char_count": 723,
+    "word_count": 103
+  },
+  "chunk_054": {
+    "chunk_id": "chunk_054",
+    "text": "Our Portfolio. Showcasing successful security projects and transformations across industries.\n\nStats:\n- 500+ Projects Completed\n- 250+ Organizations Protected\n- 400+ Security Professionals\n- 20+ Years of Experience\n\nFeatured Projects:\n\n1. Enterprise Security Audit (Security Assessment): Comprehensive security audit for Fortune 500 financial institution. 500+ systems audited, 47 critical issues identified, 100% remediation achieved.\n\n2. Cloud Migration Security (Cloud Security): Secured enterprise migration to multi-cloud infrastructure. 3 cloud platforms protected, Zero downtime migration, 99.99% uptime.\n\n3. Incident Response (Incident Management): Rapid response to advanced persistent threat (APT) attack. 4-hour detection, 2-hour containment, Full forensic analysis.",
+    "source": "PortfolioPage.tsx",
+    "section": "Portfolio - Overview",
+    "page_title": "Our Portfolio",
+    "char_count": 727,
+    "word_count": 94
+  },
+  "chunk_055": {
+    "chunk_id": "chunk_055",
+    "text": "4. Compliance Framework (Compliance): Implementation of ISO 27001 and GDPR compliance frameworks. 100% compliant, Full audit trail, Automated monitoring.\n\n5. SOC Implementation (Security Operations): 24/7 Security Operations Center deployment and staffing. 24/7 monitoring, 30-min response time, 99.9% availability.\n\n6. Security Awareness (Training): Organization-wide security awareness and training program. 10,000+ employees trained, 87% completion rate, Ongoing phishing tests.\n\nIndustries We Serve:\n- Financial Services: Banking, Insurance, Payment Processing\n- Healthcare: Hospitals, Clinics, Medical Devices\n- Government: Federal, State, Local Agencies\n- Technology: SaaS, Cloud, Software Development",
+    "source": "PortfolioPage.tsx",
+    "section": "Portfolio - Projects and Industries",
+    "page_title": "Our Portfolio",
+    "char_count": 689,
+    "word_count": 85
+  },
+  "chunk_056": {
+    "chunk_id": "chunk_056",
+    "text": "Real-World Solutions - Case Studies. See how Cybersecurity Umbrella has helped organizations strengthen their security posture and achieve compliance.\n\nCase Study 1: City of Toronto - Secure digital banking solution serving 100k+ users.\n- Challenge: Needed secure digital banking platform with real-time transaction processing and advanced fraud detection.\n- Solution: Deployed comprehensive security architecture with real-time monitoring and AI-powered fraud detection.\n- Results: 100k+ active users, 99.99% uptime, Zero security breaches.\n\nCase Study 2: IBM Security - HIPAA-compliant healthcare platform.\n- Challenge: Streamline patient management while maintaining strict HIPAA compliance and data protection.\n- Solution: Built HIPAA-compliant platform with end-to-end encryption and audit trails for medical records.\n- Results: Full HIPAA compliance, Streamlined workflows, Enhanced patient data protection.",
+    "source": "CaseStudiesPage.tsx",
+    "section": "Case Studies - Part 1",
+    "page_title": "Case Studies",
+    "char_count": 853,
+    "word_count": 112
+  },
+  "chunk_057": {
+    "chunk_id": "chunk_057",
+    "text": "Case Study 3: TelosTouch - AI-based fraud detection and SOC2 compliance.\n- Challenge: Implement advanced fraud detection in banking systems while meeting SOC2 compliance requirements.\n- Solution: Developed AI-based fraud detection with real-time alerts and SOC2 compliant security controls.\n- Results: 99.9% fraud detection rate, SOC2 certified, Reduced transaction risks by 87%.\n\nSuccess Metrics:\n- 100% Projects Completed On-Time\n- 500+ Successful Deployments\n- 98% Client Satisfaction Rate\n- 99.99% System Uptime Average",
+    "source": "CaseStudiesPage.tsx",
+    "section": "Case Studies - Part 2",
+    "page_title": "Case Studies",
+    "char_count": 519,
+    "word_count": 72
+  },
+  "chunk_058": {
+    "chunk_id": "chunk_058",
+    "text": "Blog - Security Insights. Expert analysis, industry trends, and strategic advice to help you stay ahead of evolving cyber threats.\n\nLatest Articles:\n\n1. Zero Trust Architecture: More Than Just a Buzzword - Why modern enterprises are shifting from perimeter-based security to a 'never trust, always verify' model for their cloud infrastructure. (Cloud Security, 5 min read)\n\n2. Anatomy of a Ransomware Attack - A step-by-step breakdown of how ransomware infiltrates networks and the critical kill-chain stages where you can stop it. (Threat Analysis, 7 min read)\n\n3. The Human Firewall: Employee Training Essentials - Technical controls aren't enough. Learn how to build a culture of security awareness to prevent social engineering attacks. (Training, 4 min read)",
+    "source": "BlogPage.tsx",
+    "section": "Blog - Articles Part 1",
+    "page_title": "Security Insights Blog",
+    "char_count": 740,
+    "word_count": 113
+  },
+  "chunk_059": {
+    "chunk_id": "chunk_059",
+    "text": "4. Securing the IoT Frontier - With billions of connected devices, IoT represents a massive attack surface. Here are the best practices for securing smart infrastructure. (IoT Security, 6 min read)\n\n5. Data Privacy Regulations in 2025 - Navigating the complex landscape of global data privacy laws and what they mean for your compliance strategy. (Compliance, 8 min read)\n\n6. AI vs AI: The Future of Cyber Warfare - How defensive AI is evolving to combat increasingly sophisticated machine-learning-driven cyber attacks. (AI Security, 6 min read)",
+    "source": "BlogPage.tsx",
+    "section": "Blog - Articles Part 2",
+    "page_title": "Security Insights Blog",
+    "char_count": 553,
+    "word_count": 83
+  },
+  "chunk_060": {
+    "chunk_id": "chunk_060",
+    "text": "Client Testimonials:\n\n\"Their team delivered exceptional results, transforming our legacy system into a modern, scalable platform. The attention to security and performance was outstanding.\" - Sarah Johnson, CTO, TechCorp Industries\n\n\"Working with this team was a game-changer. They not only met our technical requirements but also provided strategic insights that improved our business processes.\" - Michael Chen, VP of Engineering, InnovateX\n\n\"The cybersecurity audit they conducted revealed critical vulnerabilities we weren't aware of. Their comprehensive approach saved us from potential disasters.\" - Emily Rodriguez, CISO, SecureBank",
+    "source": "Testimonials.tsx",
+    "section": "Home - Client Testimonials",
+    "page_title": "Cybersecurity Umbrella - Home",
+    "char_count": 608,
+    "word_count": 82
+  },
+  "chunk_061": {
+    "chunk_id": "chunk_061",
+    "text": "Footer - Contact and Navigation.\n\nPopular Services: Advisory & Assurance, Assessment & Review, Innovation & Development, Cyber-SOC, Training & Awareness.\n\nSite Navigation: Home, Services, Product, About-Us, Contact-Us.\n\nOffices:\nCanada Region: 1, Dundas Street West Suites 2500, Toronto, ON, M5G 1Z3\nIndia Region: 406, Manthan Apartment, Above Central Bank of India, Gujarat Gas Circle, Adajan, Surat- 395009\n\nContact Numbers:\n- Canada: +1-437-500-4194\n- Canada: +1-437-782-3696\n- India: +91-7096022911\n\nEmail: support@cybersecurityumbrella.com, hr@cybersecurityumbrella.com\n\nSocial Media: LinkedIn, Instagram (@cybersecurityumbrella)\n\nCopyright © Cybersecurity Umbrella",
+    "source": "Footer.tsx",
+    "section": "Footer - Contact Details",
+    "page_title": "Cybersecurity Umbrella - Footer",
+    "char_count": 662,
+    "word_count": 80
+  },
+  "chunk_062": {
+    "chunk_id": "chunk_062",
+    "text": "Message from the Managing Director: In my experience, organizations rarely think about security until something breaks an unexpected incident, a compliance gap, or a moment where trust is questioned. By then, the cost is no longer technical; it becomes operational, reputational, and often irreversible. In environments where trust underpins every transaction, resilience and governance cannot remain secondary considerations. They have to be built into everyday decisions how systems are designed, how access is controlled, and how accountability is maintained. Cybersecurity Umbrella was established on this very principle, not merely as a provider of tools, but as a custodian of digital assurance, committed to helping organizations navigate complexity with clarity and confidence. Sajid Saiyed, Managing Director",
+    "source": "CSU-Website v2.0.15.4.26",
+    "section": "About - Leadership Note",
+    "page_title": "About Cybersecurity Umbrella",
+    "char_count": 829,
+    "word_count": 110
+  }
+}

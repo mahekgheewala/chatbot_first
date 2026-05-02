@@ -1,0 +1,117 @@
+{
+  "url": "/services",
+  "title": "Cybersecurity Services | Cybersecurity Umbrella",
+  "sections": [
+    {
+      "heading": "Comprehensive Security Services",
+      "level": "h1",
+      "content": [
+        {
+          "type": "text",
+          "text": "IntelliTech provides a complete umbrella of cybersecurity services designed to protect every aspect of your digital infrastructure."
+        }
+      ]
+    },
+    {
+      "heading": "Vulnerability Management",
+      "level": "h2",
+      "content": [
+        {
+          "type": "text",
+          "text": "Continuous vulnerability scanning, assessment, and remediation. Identify and patch security weaknesses before they can be exploited."
+        },
+        {
+          "type": "list",
+          "items": [
+            "Automated vulnerability scanning",
+            "CVSS-based risk prioritization",
+            "Remediation tracking and reporting",
+            "Compliance mapping"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Penetration Testing",
+      "level": "h2",
+      "content": [
+        {
+          "type": "text",
+          "text": "Simulated cyberattacks to test your defenses. Our ethical hackers identify vulnerabilities that automated tools might miss."
+        },
+        {
+          "type": "list",
+          "items": [
+            "Web application penetration testing",
+            "Network infrastructure testing",
+            "Social engineering assessments",
+            "Physical security testing"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "24/7 Security Operations Center (SOC)",
+      "level": "h2",
+      "content": [
+        {
+          "type": "text",
+          "text": "Round-the-clock monitoring, detection, and response to security threats. Our SOC team uses advanced SIEM and AI-powered analytics."
+        },
+        {
+          "type": "list",
+          "items": [
+            "Real-time threat detection and alerting",
+            "Incident triage and escalation",
+            "Forensic analysis and investigation",
+            "Threat intelligence integration"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Incident Response",
+      "level": "h2",
+      "content": [
+        {
+          "type": "text",
+          "text": "Rapid response to security incidents with our expert incident response team available 24/7."
+        },
+        {
+          "type": "list",
+          "items": [
+            "Incident detection and containment",
+            "Root cause analysis",
+            "Forensic investigation",
+            "Recovery and remediation"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Compliance & Governance",
+      "level": "h2",
+      "content": [
+        {
+          "type": "text",
+          "text": "Help achieve and maintain compliance with major regulatory frameworks and standards."
+        },
+        {
+          "type": "list",
+          "items": [
+            "ISO 27001 implementation and audit",
+            "NIST Cybersecurity Framework",
+            "GDPR compliance consulting",
+            "HIPAA and PCI DSS guidance"
+          ]
+        }
+      ]
+    }
+  ],
+  "images": [
+    {
+      "url": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=600",
+      "alt_text": "Cybersecurity professional analyzing threat data on multiple monitors"
+    }
+  ]
+}

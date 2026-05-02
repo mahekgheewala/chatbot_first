@@ -1,0 +1,17 @@
+fastapi
+uvicorn
+pydantic
+python-dotenv
+sqlalchemy
+requests
+lxml
+apscheduler
+beautifulsoup4
+playwright
+html2text
+pillow
+opencv-python
+pytesseract
+numpy
+psycopg2-binary
+tabulate

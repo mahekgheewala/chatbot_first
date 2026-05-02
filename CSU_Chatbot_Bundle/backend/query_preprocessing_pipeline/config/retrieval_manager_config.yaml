@@ -1,0 +1,219 @@
+# Retrieval Manager Configuration (Step 4)
+# Multi-attempt retrieval strategy with progressive relaxation of thresholds
+
+retrieval_attempts:
+  attempt_1_standard:
+    name: "Standard Retrieval"
+    description: "Direct query retrieval with safe threshold"
+    similarity_threshold: 0.40
+    max_chunks: 5
+    expected_success_rate: "60-70%"
+    strategy: "Use context-enriched query as-is"
+    confidence_level: "HIGH"
+    add_disclaimer: false
+    
+  attempt_2_synonym_enrichment:
+    name: "Synonym Enrichment + Relaxed Threshold"
+    description: "Add synonyms to increase semantic coverage"
+    similarity_threshold: 0.38
+    max_chunks: 5
+    expected_success_rate: "15-20%"
+    strategy: "Enriched query + synonym variants"
+    confidence_level: "MEDIUM"
+    add_disclaimer: true
+    disclaimer_text: "Here's what I found related to your question:"
+    
+  attempt_3_query_broadening:
+    name: "Query Broadening + More Relaxed Threshold"
+    description: "Generalize query by removing modifiers"
+    similarity_threshold: 0.35
+    max_chunks: 5
+    expected_success_rate: "5-10%"
+    strategy: "Simplified, broader query"
+    confidence_level: "MEDIUM"
+    add_disclaimer: true
+    disclaimer_text: "Based on available information:"
+    
+  attempt_4_keyword_extraction:
+    name: "Keyword Extraction + Hybrid Search"
+    description: "Extract keywords and search individually"
+    similarity_threshold: 0.33
+    max_chunks: 5
+    expected_success_rate: "3-5%"
+    strategy: "Individual keyword searches combined"
+    confidence_level: "LOW"
+    add_disclaimer: true
+    disclaimer_text: "Here's some relevant information that might help:"
+    keywords_per_search: 3
+
+# Synonym mappings for Attempt 2
+synonyms:
+  services:
+    - "offerings"
+    - "solutions"
+    - "products"
+    - "capabilities"
+    - "offerings"
+  
+  contact:
+    - "reach"
+    - "communication"
+    - "get in touch"
+    - "connect"
+    - "communication channels"
+  
+  cloud:
+    - "cloud computing"
+    - "cloud security"
+    - "cloud solutions"
+    - "cloud services"
+  
+  cybersecurity:
+    - "cyber security"
+    - "security services"
+    - "information security"
+    - "cyber"
+  
+  internship:
+    - "internships"
+    - "intern programs"
+    - "training programs"
+  
+  phone:
+    - "mobile"
+    - "mobile phone"
+    - "phone number"
+    - "call"
+    - "telephone"
+    - "contact number"
+  
+  location:
+    - "office"
+    - "address"
+    - "office location"
+    - "where"
+  
+  careers:
+    - "jobs"
+    - "positions"
+    - "opportunities"
+    - "employment"
+    - "hiring"
+  
+  email:
+    - "email address"
+    - "email id"
+    - "contact email"
+    - "electronic mail"
+  
+  pricing:
+    - "cost"
+    - "price"
+    - "fees"
+    - "rates"
+    - "cost structure"
+  
+  application:
+    - "apply"
+    - "application process"
+    - "how to apply"
+    - "submission"
+
+# Query broadening rules for Attempt 3
+broadening_rules:
+  # Remove common modifiers to simplify query
+  modifiers_to_remove:
+    - "complete"
+    - "detailed"
+    - "specific"
+    - "current"
+    - "available"
+    - "enterprise"
+    - "advanced"
+    - "professional"
+    - "executive"
+  
+  # Generalization mappings
+  generalization:
+    "cloud security services": "cloud services"
+    "internship requirements": "internships"
+    "cybersecurity pricing": "cybersecurity services"
+    "SOC operations support": "cybersecurity services"
+    "contact email address": "contact information"
+    "career opportunities": "careers"
+    "service offerings": "services"
+    "pricing information": "pricing"
+    "application process": "application"
+    "requirement documents": "requirements"
+
+# Out-of-domain detection for final fallback
+out_of_domain_detection:
+  keywords:
+    weather:
+      - "weather"
+      - "temperature"
+      - "forecast"
+      - "rain"
+      - "sunny"
+      - "cloudy"
+    
+    recipes:
+      - "recipe"
+      - "cooking"
+      - "recipe"
+      - "ingredients"
+      - "bake"
+      - "cook"
+    
+    sports:
+      - "sports"
+      - "game"
+      - "score"
+      - "team"
+      - "player"
+      - "match"
+    
+    news:
+      - "news"
+      - "headlines"
+      - "breaking"
+      - "current events"
+    
+    finance:
+      - "stock"
+      - "market"
+      - "crypto"
+      - "bitcoin"
+      - "trading"
+    
+    entertainment:
+      - "movie"
+      - "film"
+      - "show"
+      - "music"
+      - "song"
+      - "album"
+      - "actor"
+      - "actress"
+
+# Fallback messages
+fallback_messages:
+  out_of_domain: "I can only answer questions about CSU's services, careers, and company information."
+  in_domain_no_data: "I don't have specific information about that yet. Could you ask about our services, contact details, or career opportunities?"
+
+# Performance targets
+performance_targets:
+  attempt_1_max_ms: 300
+  attempt_2_max_ms: 300
+  attempt_3_max_ms: 300
+  attempt_4_max_ms: 300
+  total_all_attempts_max_ms: 1200
+  typical_first_attempt_success_ms: 300
+
+# Logging configuration
+logging:
+  log_all_attempts: true
+  log_chunk_details: true
+  log_similarity_scores: true
+  log_processing_times: true
+  log_final_decision: true

@@ -1,0 +1,50 @@
+{
+  "timestamp": "2026-01-06T17:45:26.235115",
+  "tests": [
+    {
+      "name": "FAISS Index Load",
+      "status": "PASS",
+      "vectors": 28
+    },
+    {
+      "name": "Chunk ID Mapping",
+      "status": "PASS",
+      "chunks": 28
+    },
+    {
+      "name": "Chunks Data",
+      "status": "PASS",
+      "chunks": 28
+    },
+    {
+      "name": "Embeddings",
+      "status": "PASS",
+      "valid_embeddings": 28,
+      "dimensions": [
+        384
+      ]
+    },
+    {
+      "name": "Search Engine Info",
+      "status": "PASS",
+      "info": {
+        "timestamp": "2026-01-06T17:43:50.079708",
+        "status": "ready",
+        "index_path": "data/scraped/faiss_index.bin",
+        "mapping_path": "data/scraped/chunk_id_mapping.json",
+        "chunks_path": "data/scraped/chunks.json",
+        "total_vectors": 28,
+        "dimension": 384,
+        "model": "all-MiniLM-L6-v2"
+      }
+    },
+    {
+      "name": "File Organization",
+      "status": "PASS",
+      "files_present": 5,
+      "total_files": 5
+    }
+  ],
+  "passed": 6,
+  "failed": 0
+}

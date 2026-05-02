@@ -1,0 +1,43 @@
+{
+  "url": "/contact",
+  "title": "Contact IntelliTech | Get Your Security Assessment",
+  "sections": [
+    {
+      "heading": "Contact IntelliTech",
+      "level": "h1",
+      "content": [
+        {
+          "type": "text",
+          "text": "Ready to strengthen your security? Contact our security experts today for a free assessment."
+        }
+      ]
+    },
+    {
+      "heading": "Contact Information",
+      "level": "h2",
+      "content": [
+        {
+          "type": "list",
+          "items": [
+            "Phone: +1 (800) 123-4567",
+            "Email: security@intellitech.com",
+            "Address: 123 Security Plaza, Tech City, TC 12345",
+            "SOC Support: +1 (800) 987-6543",
+            "Emergency Hotline: +1 (800) 911-2022"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Send us a Message",
+      "level": "h2",
+      "content": [
+        {
+          "type": "text",
+          "text": "Our team will respond to your inquiry within 24 hours. Include details about your security requirements."
+        }
+      ]
+    }
+  ],
+  "images": []
+}

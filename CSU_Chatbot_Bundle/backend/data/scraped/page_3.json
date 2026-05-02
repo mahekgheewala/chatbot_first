@@ -1,0 +1,69 @@
+{
+  "url": "/products",
+  "title": "Security Products | IntelliTech",
+  "sections": [
+    {
+      "heading": "IntelliTech Security Platform",
+      "level": "h1",
+      "content": [
+        {
+          "type": "text",
+          "text": "Unified platform for comprehensive threat detection, prevention, and response across your entire infrastructure."
+        }
+      ]
+    },
+    {
+      "heading": "Key Features",
+      "level": "h2",
+      "content": [
+        {
+          "type": "list",
+          "items": [
+            "AI-powered threat detection and prediction",
+            "Behavioral analysis and anomaly detection",
+            "Automated response workflows",
+            "Unified dashboard across all security tools",
+            "Real-time visibility into security posture",
+            "Integration with existing security infrastructure"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Endpoint Protection",
+      "level": "h2",
+      "content": [
+        {
+          "type": "text",
+          "text": "Advanced endpoint protection combining antivirus, anti-malware, and behavioral detection."
+        }
+      ]
+    },
+    {
+      "heading": "Network Security Appliance",
+      "level": "h2",
+      "content": [
+        {
+          "type": "text",
+          "text": "Next-generation firewall with threat prevention, intrusion detection/prevention, and application visibility."
+        }
+      ]
+    },
+    {
+      "heading": "Cloud Security Gateway",
+      "level": "h2",
+      "content": [
+        {
+          "type": "text",
+          "text": "Protect cloud workloads and data with real-time threat detection and DLP capabilities."
+        }
+      ]
+    }
+  ],
+  "images": [
+    {
+      "url": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=600",
+      "alt_text": "Cloud security infrastructure with encrypted data protection"
+    }
+  ]
+}

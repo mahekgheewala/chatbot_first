@@ -1,0 +1,229 @@
+﻿.venv\Scripts\python.exe : Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to 
+enable higher rate limits and faster downloads.
+At line:1 char:1
++ .venv\Scripts\python.exe qa_tests_t2.py > test_results_fixed.txt 2>&1
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Warning: You ar...ster downloads.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+================================================================================
+INITIALIZING RAG (This will load FAISS and Models)
+================================================================================
+
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]
+Loading weights: 100%|##########| 103/103 [00:00<00:00, 2300.13it/s]
+
+Loading weights:   0%|          | 0/105 [00:00<?, ?it/s]
+Loading weights: 100%|##########| 105/105 [00:00<00:00, 2453.51it/s]
+[SUCCESS] RAG Initialized.
+
+================================================================================
+TEST 4.1 - QUERY: 'what are your products'
+================================================================================
+RANK | CHUNK_ID | CHUNK_TIER | SECTION | SIM_SCORE | RERANK | TEXT
+--------------------------------------------------------------------------------
+   1 | chunk_010 | FAQ        | Home - FAQ      | 0.3995 | -1.6272 | Frequently Asked Questions (Home Page):  Q: What i
+   2 | chunk_261 | BOT_IDENTITY | Bot Identity    | 0.3905 | -3.9098 | I am the CSU Virtual Assistant. I am here to help 
+   3 | chunk_032 | SUPPORTING | Services - Core | 0.3948 | -6.2393 | Our Core Services:  1. Custom Software Solutions: 
+   4 | chunk_054 | SUPPORTING | Portfolio - Ove | 0.3884 | -10.0575 | Our Portfolio. Showcasing successful security proj
+   5 | chunk_013 | ABOUT      | About - Stats a | 0.3844 | -10.4258 | By The Numbers: - 500+ Enterprise Clients - 400+ S
+
+================================================================================
+TEST 4.2 - QUERY: 'products'
+================================================================================
+RANK | CHUNK_ID | CHUNK_TIER | SECTION | SIM_SCORE | RERANK | TEXT
+--------------------------------------------------------------------------------
+   1 | chunk_005 | ABOUT      | Home - Why Us   | 0.3918 | -5.2327 | Why Us? Simple, Smart, Reliable. We eliminate comp
+   2 | chunk_074 | SUPPORTING | Industries - Re | 0.3931 | -7.1288 | Industry: Retail. Safeguarding consumer trust with
+   3 | chunk_054 | SUPPORTING | Portfolio - Ove | 0.3859 | -8.8598 | Our Portfolio. Showcasing successful security proj
+   4 | chunk_060 | TESTIMONIAL | Home - Client T | 0.3864 | -8.9131 | Client Testimonials:  "Their team delivered except
+   5 | chunk_073 | SUPPORTING | Industries - Go | 0.3897 | -9.2429 | Industry: Government. Empowering public sectors wi
+
+================================================================================
+TEST 4.3 - QUERY: 'tell me about CXO MAP'
+================================================================================
+RANK | CHUNK_ID | CHUNK_TIER | SECTION | SIM_SCORE | RERANK | TEXT
+--------------------------------------------------------------------------------
+   1 | chunk_008 | CORE_PRODUCT | Home - Products | 0.5130 | 4.5729 | Our Products. Discover innovative solutions that e
+   2 | chunk_015 | CORE_PRODUCT | Products - Over | 0.5420 | 4.0839 | Our Products. A comprehensive suite of cybersecuri
+   3 | chunk_016 | CORE_PRODUCT | CXO MAP - Featu | 0.4742 | 3.3097 | CXO MAP - Gap Analysis Platform. See the Unseen: T
+   4 | chunk_019 | FAQ        | CXO MAP - FAQ   | 0.5146 | 3.0611 | Q: How often should a Compliance Gap Analysis be d
+   5 | chunk_026 | CORE_PRODUCT | CXO Risk - Feat | 0.4696 | 2.4963 | CXO RISK - Build a Business-Driven Cyber Security 
+
+================================================================================
+TEST 4.4 - QUERY: 'what tools do you use for automation'
+================================================================================
+RANK | CHUNK_ID | CHUNK_TIER | SECTION | SIM_SCORE | RERANK | TEXT
+--------------------------------------------------------------------------------
+   1 | chunk_050 | SERVICE    | R&D Automation  | 0.5428 | 5.6072 | R&D Automation Sub-Services:  1. AI-driven DLP Sol
+   2 | chunk_052 | SERVICE    | R&D Automation  | 0.5087 | 3.1776 | R&D Automation Strategic Value. As cyber risks sca
+   3 | chunk_260 | SUB_PRODUCT_DIRECTORY | Sub-Products Di | 0.4705 | 2.0689 | Cybersecurity Umbrella utilizes several specialize
+   4 | chunk_049 | SERVICE    | R&D Automation  | 0.4703 | 1.2210 | Research, Development & Automation - Turn innovati
+   5 | chunk_051 | SERVICE    | R&D Automation  | 0.4767 | 0.3495 | 4. Research for Threat Detection: We conduct dedic
+
+================================================================================
+TEST 4.5 - QUERY: 'SOC Central features'
+================================================================================
+RANK | CHUNK_ID | CHUNK_TIER | SECTION | SIM_SCORE | RERANK | TEXT
+--------------------------------------------------------------------------------
+   1 | chunk_023 | CORE_PRODUCT | SOC Central - F | 0.4787 | 8.5695 | SOC CENTRAL - World's Most Intelligent SOC Platfor
+   2 | chunk_024 | FAQ        | SOC Central - F | 0.5179 | 5.7515 | Interactive Section: Empowering Teams to Act Faste
+   3 | chunk_015 | CORE_PRODUCT | Products - Over | 0.4616 | 3.4852 | Our Products. A comprehensive suite of cybersecuri
+   4 | chunk_025 | FAQ        | SOC Central - F | 0.4690 | -0.0617 | Q: How does a SOC platform enhance threat detectio
+   5 | chunk_039 | SERVICE    | Cyber-SOC - Why | 0.4641 | -1.3211 | Why Choose Our Cyber-SOC? Cyber threats today are 
+
+================================================================================
+TEST 5.1 - QUERY: 'contact information'
+================================================================================
+RANK | CHUNK_ID | CHUNK_TIER | SECTION | SIM_SCORE | RERANK | TEXT
+--------------------------------------------------------------------------------
+   1 | chunk_262 | CONTACT_BRIDGE | Contact Intent  | 0.4491 | -2.0580 | Our team at Cybersecurity Umbrella is ready to hel
+   2 | chunk_061 | CONTACT    | Footer - Contac | 0.4398 | -2.5928 | Footer - Contact and Navigation.  Popular Services
+   3 | chunk_053 | CONTACT    | Contact - Infor | 0.4513 | -3.3889 | Contact Us - Talk to our security team. We respond
+   4 | chunk_261 | BOT_IDENTITY | Bot Identity    | 0.4324 | -5.3130 | I am the CSU Virtual Assistant. I am here to help 
+   5 | chunk_062 | ABOUT      | About - Leaders | 0.3832 | -10.7819 | Message from the Managing Director: ,In my experie
+
+================================================================================
+TEST 5.2 - QUERY: 'phone number'
+================================================================================
+RANK | CHUNK_ID | CHUNK_TIER | SECTION | SIM_SCORE | RERANK | TEXT
+--------------------------------------------------------------------------------
+   1 | chunk_053 | CONTACT    | Contact - Infor | 0.4624 | 0.8655 | Contact Us - Talk to our security team. We respond
+   2 | chunk_061 | CONTACT    | Footer - Contac | 0.4391 | -0.6687 | Footer - Contact and Navigation.  Popular Services
+   3 | chunk_262 | CONTACT_BRIDGE | Contact Intent  | 0.4256 | -8.2166 | Our team at Cybersecurity Umbrella is ready to hel
+   4 | chunk_261 | BOT_IDENTITY | Bot Identity    | 0.3985 | -10.9535 | I am the CSU Virtual Assistant. I am here to help 
+   5 | chunk_071 | SUPPORTING | Industries - He | 0.3626 | -11.2401 | Industry: Healthcare. Protecting patient lives and
+
+================================================================================
+TEST 5.3 - QUERY: 'how do I connect with you'
+================================================================================
+RANK | CHUNK_ID | CHUNK_TIER | SECTION | SIM_SCORE | RERANK | TEXT
+--------------------------------------------------------------------------------
+   1 | chunk_262 | CONTACT_BRIDGE | Contact Intent  | 0.4046 | -5.4005 | Our team at Cybersecurity Umbrella is ready to hel
+   2 | chunk_261 | BOT_IDENTITY | Bot Identity    | 0.3855 | -9.1540 | I am the CSU Virtual Assistant. I am here to help 
+   3 | chunk_053 | CONTACT    | Contact - Infor | 0.3839 | -10.7334 | Contact Us - Talk to our security team. We respond
+   4 | chunk_061 | CONTACT    | Footer - Contac | 0.3719 | -11.1211 | Footer - Contact and Navigation.  Popular Services
+   5 | chunk_001 | ABOUT      | Home - Hero Sec | 0.3706 | -11.2246 | Welcome to Cybersecurity Umbrella. Secure Today. L
+
+================================================================================
+TEST 5.4 - QUERY: 'reach out'
+================================================================================
+RANK | CHUNK_ID | CHUNK_TIER | SECTION | SIM_SCORE | RERANK | TEXT
+--------------------------------------------------------------------------------
+   1 | chunk_262 | CONTACT_BRIDGE | Contact Intent  | 0.3978 | 2.0744 | Our team at Cybersecurity Umbrella is ready to hel
+   2 | chunk_261 | BOT_IDENTITY | Bot Identity    | 0.3858 | -9.1383 | I am the CSU Virtual Assistant. I am here to help 
+   3 | chunk_053 | CONTACT    | Contact - Infor | 0.3909 | -9.6259 | Contact Us - Talk to our security team. We respond
+   4 | chunk_035 | SERVICE    | Cyber-SOC - Ove | 0.3679 | -10.2441 | Cyber-SOC - Managed Detection and Response. Modern
+   5 | chunk_061 | CONTACT    | Footer - Contac | 0.3908 | -10.3387 | Footer - Contact and Navigation.  Popular Services
+
+================================================================================
+TEST 5.5 - QUERY: 'talk to someone'
+================================================================================
+RANK | CHUNK_ID | CHUNK_TIER | SECTION | SIM_SCORE | RERANK | TEXT
+--------------------------------------------------------------------------------
+   1 | chunk_053 | CONTACT    | Contact - Infor | 0.3576 | -7.3855 | Contact Us - Talk to our security team. We respond
+   2 | chunk_262 | CONTACT_BRIDGE | Contact Intent  | 0.3765 | -8.5041 | Our team at Cybersecurity Umbrella is ready to hel
+   3 | chunk_261 | BOT_IDENTITY | Bot Identity    | 0.3630 | -9.2628 | I am the CSU Virtual Assistant. I am here to help 
+   4 | chunk_035 | SERVICE    | Cyber-SOC - Ove | 0.3535 | -10.4523 | Cyber-SOC - Managed Detection and Response. Modern
+   5 | chunk_073 | SUPPORTING | Industries - Go | 0.3560 | -11.1686 | Industry: Government. Empowering public sectors wi
+
+================================================================================
+TEST 5.6 - QUERY: 'where are your offices'
+================================================================================
+RANK | CHUNK_ID | CHUNK_TIER | SECTION | SIM_SCORE | RERANK | TEXT
+--------------------------------------------------------------------------------
+   1 | chunk_262 | CONTACT_BRIDGE | Contact Intent  | 0.3883 | -2.5568 | Our team at Cybersecurity Umbrella is ready to hel
+   2 | chunk_061 | CONTACT    | Footer - Contac | 0.3819 | -3.6050 | Footer - Contact and Navigation.  Popular Services
+   3 | chunk_053 | CONTACT    | Contact - Infor | 0.3908 | -4.1953 | Contact Us - Talk to our security team. We respond
+   4 | chunk_261 | BOT_IDENTITY | Bot Identity    | 0.3932 | -6.3213 | I am the CSU Virtual Assistant. I am here to help 
+   5 | chunk_054 | SUPPORTING | Portfolio - Ove | 0.3818 | -11.2014 | Our Portfolio. Showcasing successful security proj
+
+================================================================================
+TEST 6.1 - QUERY: 'What is the CSU virtual assistant and what can it help with'
+================================================================================
+RANK | CHUNK_ID | CHUNK_TIER | SECTION | SIM_SCORE | RERANK | TEXT
+--------------------------------------------------------------------------------
+   1 | chunk_261 | BOT_IDENTITY | Bot Identity    | 0.5287 | 6.8460 | I am the CSU Virtual Assistant. I am here to help 
+   2 | chunk_259 | CORE_PRODUCT_SUMMARY | Core Products S | 0.4849 | -1.1842 | Cybersecurity Umbrella (CSU) offers 4 flagship cor
+   3 | chunk_021 | FAQ        | CXO Training -  | 0.4474 | -10.3841 | Empowering Cyber Resilience Through Intelligence. 
+   4 | chunk_008 | CORE_PRODUCT | Home - Products | 0.4453 | -10.5547 | Our Products. Discover innovative solutions that e
+   5 | chunk_015 | CORE_PRODUCT | Products - Over | 0.4388 | -10.6216 | Our Products. A comprehensive suite of cybersecuri
+
+================================================================================
+TEST 6.2 - QUERY: 'who are you'
+================================================================================
+RANK | CHUNK_ID | CHUNK_TIER | SECTION | SIM_SCORE | RERANK | TEXT
+--------------------------------------------------------------------------------
+   1 | chunk_261 | BOT_IDENTITY | Bot Identity    | 0.3593 | -6.4582 | I am the CSU Virtual Assistant. I am here to help 
+   2 | chunk_001 | ABOUT      | Home - Hero Sec | 0.3703 | -7.4512 | Welcome to Cybersecurity Umbrella. Secure Today. L
+   3 | chunk_262 | CONTACT_BRIDGE | Contact Intent  | 0.3627 | -7.5353 | Our team at Cybersecurity Umbrella is ready to hel
+   4 | chunk_013 | ABOUT      | About - Stats a | 0.3688 | -9.2138 | By The Numbers: - 500+ Enterprise Clients - 400+ S
+   5 | chunk_045 | SERVICE    | Assessment - Su | 0.3604 | -10.0751 | 7. Simulated User Awareness Testing: Human behavio
+
+================================================================================
+TEST 7.1 - QUERY: 'what services do you offer'
+================================================================================
+RANK | CHUNK_ID | CHUNK_TIER | SECTION | SIM_SCORE | RERANK | TEXT
+--------------------------------------------------------------------------------
+   1 | chunk_010 | FAQ        | Home - FAQ      | 0.4241 | 2.7712 | Frequently Asked Questions (Home Page):  Q: What i
+   2 | chunk_032 | SUPPORTING | Services - Core | 0.4737 | -1.4753 | Our Core Services:  1. Custom Software Solutions: 
+   3 | chunk_261 | BOT_IDENTITY | Bot Identity    | 0.4363 | -2.3949 | I am the CSU Virtual Assistant. I am here to help 
+   4 | chunk_011 | FAQ        | Home - FAQ      | 0.4233 | -3.9714 | Q: How can I protect my business from cyberattacks
+   5 | chunk_033 | SUPPORTING | Services - Core | 0.4427 | -8.1369 | 3. Mobile & Web Apps: Cross-platform mobile and pr
+
+================================================================================
+TEST 7.2 - QUERY: 'penetration testing'
+================================================================================
+RANK | CHUNK_ID | CHUNK_TIER | SECTION | SIM_SCORE | RERANK | TEXT
+--------------------------------------------------------------------------------
+   1 | chunk_042 | SERVICE    | Assessment - Su | 0.5876 | 7.3987 | Assessment Sub-Services:  1. Penetration Testing S
+   2 | chunk_046 | SERVICE    | Assessment - Bu | 0.4716 | 4.9935 | Assessment & Review - Business Impact:  - Proactiv
+   3 | chunk_041 | SERVICE    | Assessment & Re | 0.5003 | -0.8098 | Assessment & Review - Know your exposure before at
+   4 | chunk_043 | SERVICE    | Assessment - Su | 0.4856 | -7.4934 | 3. Vulnerability Assessment Services: Our vulnerab
+   5 | chunk_013 | ABOUT      | About - Stats a | 0.4568 | -11.0957 | By The Numbers: - 500+ Enterprise Clients - 400+ S
+
+================================================================================
+TEST 7.3 - QUERY: 'cyber SOC'
+================================================================================
+RANK | CHUNK_ID | CHUNK_TIER | SECTION | SIM_SCORE | RERANK | TEXT
+--------------------------------------------------------------------------------
+   1 | chunk_035 | SERVICE    | Cyber-SOC - Ove | 0.5441 | 8.8110 | Cyber-SOC - Managed Detection and Response. Modern
+   2 | chunk_039 | SERVICE    | Cyber-SOC - Why | 0.5317 | 7.5801 | Why Choose Our Cyber-SOC? Cyber threats today are 
+   3 | chunk_023 | CORE_PRODUCT | SOC Central - F | 0.5440 | 7.0389 | SOC CENTRAL - World's Most Intelligent SOC Platfor
+   4 | chunk_024 | FAQ        | SOC Central - F | 0.5444 | 6.5724 | Interactive Section: Empowering Teams to Act Faste
+   5 | chunk_025 | FAQ        | SOC Central - F | 0.5387 | 2.5817 | Q: How does a SOC platform enhance threat detectio
+
+================================================================================
+TEST 8.1 - QUERY: 'pricing plans and costs'
+================================================================================
+[INFO] Max similarity score: 0.4270
+RANK | CHUNK_ID | CHUNK_TIER | SECTION | SIM_SCORE | RERANK | TEXT
+--------------------------------------------------------------------------------
+   1 | chunk_032 | SUPPORTING | Services - Core | 0.3932 | -8.0083 | Our Core Services:  1. Custom Software Solutions: 
+   2 | chunk_033 | SUPPORTING | Services - Core | 0.4270 | -8.1982 | 3. Mobile & Web Apps: Cross-platform mobile and pr
+   3 | chunk_034 | SUPPORTING | Services - Deve | 0.3774 | -11.2145 | Our Development Process:  01. Discovery & Planning
+   4 | chunk_068 | CASE_STUDY | Case Studies -  | 0.4138 | -11.3343 | Case Study: Allstate. ,industry:Insurance | Financ
+   5 | chunk_070 | CASE_STUDY | Case Studies -  | 0.3903 | -11.3694 | Case Study: Systelos. ,logo:fS,bg:vq,industry:FinT
+
+================================================================================
+TEST 8.2 - QUERY: 'training'
+================================================================================
+RANK | CHUNK_ID | CHUNK_TIER | SECTION | SIM_SCORE | RERANK | TEXT
+--------------------------------------------------------------------------------
+   1 | chunk_047 | SERVICE    | Organizational  | 0.4343 | 1.9621 | Organizational Training & Awareness - Turn your pe
+   2 | chunk_031 | SERVICE    | Services - Trai | 0.4146 | 0.4359 | Why Awareness Training Matters for Business Succes
+   3 | chunk_030 | SERVICE    | Services - Empl | 0.4116 | 0.0691 | Security Awareness Programs That Build Lasting Res
+   4 | chunk_029 | SERVICE    | Services - Trai | 0.4171 | -0.2207 | Services - Comprehensive Software Solutions. From 
+   5 | chunk_022 | FAQ        | CXO Training -  | 0.4334 | -0.7801 | Q: How does it reduce human error in cybersecurity
+
+================================================================================
+TEST 8.3 - QUERY: 'what is the weather today'
+================================================================================
+[INFO] Max similarity score: 0.3558
+RANK | CHUNK_ID | CHUNK_TIER | SECTION | SIM_SCORE | RERANK | TEXT
+--------------------------------------------------------------------------------
+   1 | chunk_001 | ABOUT      | Home - Hero Sec | 0.3516 | -10.9211 | Welcome to Cybersecurity Umbrella. Secure Today. L
+   2 | chunk_007 | SERVICE    | Home - Core Sec | 0.3530 | -11.2417 | 03. Automation & Development: We drive intelligent
+   3 | chunk_040 | SERVICE    | Cyber-SOC - Cor | 0.3558 | -11.2932 | Core Capabilities of Cyber-SOC: - 24/7 Monitoring:
+   4 | chunk_002 | SUPPORTING | Home - Top Thre | 0.3551 | -11.3050 | Top Threats In The World. Stay ahead of emerging c
+   5 | chunk_038 | SERVICE    | Cyber-SOC - Sub | 0.3534 | -11.3269 | 6. Threat Intelligence Integration: We integrate g

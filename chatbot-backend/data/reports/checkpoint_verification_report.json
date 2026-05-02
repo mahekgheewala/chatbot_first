@@ -1,0 +1,111 @@
+{
+  "timestamp": "2026-01-06T17:27:57.462879",
+  "all_passed": true,
+  "checks": [
+    {
+      "name": "sentence-transformers installed",
+      "status": "PASS",
+      "details": "Library available for embedding operations"
+    },
+    {
+      "name": "embeddings.json exists",
+      "status": "PASS",
+      "details": "data/scraped/embeddings.json found"
+    },
+    {
+      "name": "embedding_metadata.json exists",
+      "status": "PASS",
+      "details": "data/scraped/embedding_metadata.json found"
+    },
+    {
+      "name": "embedding_validation_report.json exists",
+      "status": "PASS",
+      "details": "data/scraped/embedding_validation_report.json found"
+    },
+    {
+      "name": "chunks.json exists",
+      "status": "PASS",
+      "details": "data/scraped/chunks.json found"
+    },
+    {
+      "name": "embeddings.json loads successfully",
+      "status": "PASS",
+      "details": "JSON parsed successfully with 28 chunks"
+    },
+    {
+      "name": "chunks.json loads successfully",
+      "status": "PASS",
+      "details": "JSON parsed successfully with 28 chunks"
+    },
+    {
+      "name": "All chunks have embeddings generated",
+      "status": "PASS",
+      "details": "28/28 chunks have embeddings"
+    },
+    {
+      "name": "All embeddings have correct dimension (384)",
+      "status": "PASS",
+      "details": "Found dimensions: {384}"
+    },
+    {
+      "name": "Sample embedding dimension verified",
+      "status": "PASS",
+      "details": "First chunk has 384 dimensions"
+    },
+    {
+      "name": "No NaN values in embeddings",
+      "status": "PASS",
+      "details": "NaN values found: 0"
+    },
+    {
+      "name": "No infinite values in embeddings",
+      "status": "PASS",
+      "details": "Infinite values found: 0"
+    },
+    {
+      "name": "All embeddings are L2 normalized",
+      "status": "PASS",
+      "details": "Average magnitude: 1.000000 (target: 1.0)"
+    },
+    {
+      "name": "embedding_metadata.json contains all required fields",
+      "status": "PASS",
+      "details": "Fields found: ['total_chunks', 'embedding_model', 'embedding_dimension', 'generated_date', 'website_url', 'processing_steps', 'statistics', 'validation_results', 'file_sizes']"
+    },
+    {
+      "name": "Metadata has correct chunk count",
+      "status": "PASS",
+      "details": "Metadata: 28, Actual: 28"
+    },
+    {
+      "name": "Metadata documents embedding dimension",
+      "status": "PASS",
+      "details": "Dimension: 384"
+    },
+    {
+      "name": "Validation report overall status is PASS",
+      "status": "PASS",
+      "details": "Passed: 5/5 checks"
+    },
+    {
+      "name": "All source chunks have embeddings",
+      "status": "PASS",
+      "details": "Source chunks: 28, Embedded: 28"
+    },
+    {
+      "name": "embeddings.json has reasonable file size",
+      "status": "PASS",
+      "details": "Size: 0.3 MB"
+    },
+    {
+      "name": "All embeddings successfully generated",
+      "status": "PASS",
+      "details": "Total embeddings: 28"
+    },
+    {
+      "name": "No critical errors occurred",
+      "status": "PASS",
+      "details": "All checkpoint verifications passed"
+    }
+  ]
+}

@@ -1,0 +1,255 @@
+# Query Expansion Rules - Fallback Strategy
+# Used when LLM expansion fails, times out, or is unavailable
+
+expansion_rules:
+  
+  # CATEGORY 1: Ultra-Short Queries (1-2 words)
+  # Single-word or two-word queries that need contextual expansion
+  ultra_short:
+    services:
+      expanded_query: "What are CSU's services, offerings, products, and solutions?"
+      context: "company_services"
+      confidence_base: 0.75
+    
+    products:
+      expanded_query: "What products and solutions does CSU provide?"
+      context: "company_services"
+      confidence_base: 0.75
+    
+    offerings:
+      expanded_query: "What offerings and services does CSU provide to clients?"
+      context: "company_services"
+      confidence_base: 0.75
+    
+    email:
+      expanded_query: "What is CSU's contact email address?"
+      context: "contact_info"
+      confidence_base: 0.78
+    
+    contact:
+      expanded_query: "What is CSU's contact information, email, and phone number?"
+      context: "contact_info"
+      confidence_base: 0.80
+    
+    phone:
+      expanded_query: "What is CSU's phone number and contact information?"
+      context: "contact_info"
+      confidence_base: 0.78
+    
+    internship:
+      expanded_query: "What internship opportunities and programs does CSU offer?"
+      context: "careers"
+      confidence_base: 0.75
+    
+    internships:
+      expanded_query: "What internship opportunities and programs does CSU offer?"
+      context: "careers"
+      confidence_base: 0.75
+    
+    cloud:
+      expanded_query: "What are CSU's cloud computing services and cloud security solutions?"
+      context: "services"
+      confidence_base: 0.75
+    
+    contact_us:
+      expanded_query: "How can I contact CSU? What are the contact options?"
+      context: "contact_info"
+      confidence_base: 0.80
+    
+    careers:
+      expanded_query: "What career opportunities and job positions does CSU offer?"
+      context: "careers"
+      confidence_base: 0.75
+    
+    cybersecurity:
+      expanded_query: "What are CSU's cybersecurity services and security solutions?"
+      context: "services"
+      confidence_base: 0.75
+    
+    location:
+      expanded_query: "Where is CSU located? What are the office locations?"
+      context: "contact_info"
+      confidence_base: 0.77
+    
+    address:
+      expanded_query: "What is CSU's office address and physical location?"
+      context: "contact_info"
+      confidence_base: 0.77
+    
+    hours:
+      expanded_query: "What are CSU's business hours and support hours?"
+      context: "contact_info"
+      confidence_base: 0.75
+    
+    mobile:
+      expanded_query: "What is CSU's mobile phone number and contact information?"
+      context: "contact_info"
+      confidence_base: 0.78
+    
+  # CATEGORY 2: Question Fragments
+  # Incomplete questions that need context filling
+  fragments:
+    "email id?":
+      expanded_query: "What is CSU's contact email address and communication channels?"
+      context: "contact_info"
+      confidence_base: 0.78
+    
+    "what about cloud?":
+      expanded_query: "What are CSU's cloud services, cloud security, and cloud solutions?"
+      context: "services"
+      confidence_base: 0.75
+    
+    "and internships?":
+      expanded_query: "What internship programs, opportunities, and career development does CSU provide?"
+      context: "careers"
+      confidence_base: 0.75
+    
+    "pricing?":
+      expanded_query: "What is the pricing for CSU's services and solutions?"
+      context: "services"
+      confidence_base: 0.70
+    
+    "how to apply?":
+      expanded_query: "How can I apply for CSU's internships, jobs, or programs?"
+      context: "careers"
+      confidence_base: 0.75
+    
+    "any jobs?":
+      expanded_query: "What job positions and career opportunities does CSU currently have?"
+      context: "careers"
+      confidence_base: 0.75
+    
+    "open positions?":
+      expanded_query: "What are CSU's open job positions and career opportunities?"
+      context: "careers"
+      confidence_base: 0.75
+    
+    "how to reach?":
+      expanded_query: "How can I reach CSU? What are the contact methods?"
+      context: "contact_info"
+      confidence_base: 0.78
+    
+  # CATEGORY 3: Common Typos
+  # Map common misspellings to corrections, then expand
+  typos:
+    # Service-related typos
+    servces: "services"
+    servicez: "services"
+    srvices: "services"
+    servises: "services"
+    
+    # Product-related typos
+    prodcts: "products"
+    productss: "products"
+    
+    # Cybersecurity typos
+    cybr: "cybersecurity"
+    cybrsecurity: "cybersecurity"
+    cyber: "cybersecurity"
+    cybersec: "cybersecurity"
+    
+    # Email typos
+    emai: "email"
+    emial: "email"
+    emaul: "email"
+    
+    # Internship typos
+    intrn: "internship"
+    internshop: "internship"
+    intership: "internship"
+    
+    # Contact typos
+    contct: "contact"
+    contactt: "contact"
+    
+    # Careers typos
+    creer: "careers"
+    careeres: "careers"
+    
+    # Cloud typos
+    clod: "cloud"
+    coud: "cloud"
+  
+  # CATEGORY 4: Compound Queries (Multiple Topics with "and")
+  # Queries combining multiple topics like location + contact info
+  compound_queries:
+    "location and mobile":
+      expanded_query: "Where is CSU located? What are the office locations and mobile phone numbers?"
+      context: "contact_info"
+      confidence_base: 0.78
+    
+    "give me location and mobile":
+      expanded_query: "Where is CSU located? What are the office locations and mobile phone numbers?"
+      context: "contact_info"
+      confidence_base: 0.78
+    
+    "location and contact":
+      expanded_query: "Where is CSU located? What are the office locations and contact information?"
+      context: "contact_info"
+      confidence_base: 0.78
+    
+    "give me location and contact":
+      expanded_query: "Where is CSU located? What are the office locations and contact information?"
+      context: "contact_info"
+      confidence_base: 0.78
+    
+    "contact and location":
+      expanded_query: "What is CSU's contact information and where are the office locations?"
+      context: "contact_info"
+      confidence_base: 0.78
+    
+    "mobile and location":
+      expanded_query: "What is CSU's mobile phone number and where are the office locations?"
+      context: "contact_info"
+      confidence_base: 0.78
+
+  # CATEGORY 5: Domain Context Addition
+  # Generic questions about the company that need CSU context
+  domain_context:
+    "what do you do?":
+      expanded_query: "What does CSU do? What are CSU's services and business focus?"
+      context: "company_services"
+      confidence_base: 0.75
+    
+    "who are you?":
+      expanded_query: "What is CSU and what services does the company provide?"
+      context: "company_services"
+      confidence_base: 0.75
+    
+    "tell me about your company":
+      expanded_query: "Tell me about CSU, its services, expertise, and company information"
+      context: "company_services"
+      confidence_base: 0.75
+    
+    "what is csu?":
+      expanded_query: "What is CSU and what services does the company provide?"
+      context: "company_services"
+      confidence_base: 0.75
+    
+    "about csu":
+      expanded_query: "Tell me about CSU, its services, and business focus"
+      context: "company_services"
+      confidence_base: 0.75
+
+# Expansion Validation Rules
+validation:
+  min_words_original: 1          # Minimum words in original query
+  min_words_expanded: 5          # Expanded query must have at least 5 words
+  max_chars_expanded: 200        # Expanded query max 200 characters
+  min_length_increase: 2         # Expanded should be at least 2 words longer
+  intent_preservation_required: true  # Must not change user intent
+  
+# Typo Detection Settings
+typo_detection:
+  enabled: true
+  max_edit_distance: 2           # Max character difference to consider it a typo
+  min_query_length: 3            # Minimum query length for typo detection
+  
+# Confidence Score Adjustments
+confidence_adjustments:
+  llm_expansion: 0.85            # Base confidence for LLM expansion
+  rule_based_exact_match: 0.80   # Exact query match in rules
+  rule_based_typo_fix: 0.75      # Typo-corrected then expanded
+  rule_based_partial: 0.65       # Partial/fuzzy match
+  minimal_expansion: 0.40        # Just added CSU context or minimal change
+  no_expansion: 0.20             # Returned original query

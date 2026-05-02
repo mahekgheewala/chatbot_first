@@ -1,0 +1,73 @@
+{
+  "url": "/cyber-soc",
+  "title": "24/7 Cyber SOC | IntelliTech Security Operations",
+  "sections": [
+    {
+      "heading": "IntelliTech Cyber SOC",
+      "level": "h1",
+      "content": [
+        {
+          "type": "text",
+          "text": "Enterprise-grade Security Operations Center providing 24/7/365 threat monitoring, detection, and response."
+        }
+      ]
+    },
+    {
+      "heading": "SOC Capabilities",
+      "level": "h2",
+      "content": [
+        {
+          "type": "list",
+          "items": [
+            "Real-time SIEM monitoring and alerting",
+            "AI-powered threat detection and correlation",
+            "Automated incident triage and escalation",
+            "Threat intelligence integration",
+            "Forensic analysis and investigation",
+            "Compliance reporting and dashboards"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Our SOC Team",
+      "level": "h2",
+      "content": [
+        {
+          "type": "text",
+          "text": "Staffed 24/7 with certified analysts (GCIH, CEH, OSCP, CISSP qualified)"
+        },
+        {
+          "type": "text",
+          "text": "Average response time: < 5 minutes for critical alerts"
+        },
+        {
+          "type": "text",
+          "text": "Threat hunting team for proactive threat discovery"
+        }
+      ]
+    },
+    {
+      "heading": "SOC Services",
+      "level": "h2",
+      "content": [
+        {
+          "type": "list",
+          "items": [
+            "Managed Detection and Response (MDR)",
+            "Security Information and Event Management (SIEM)",
+            "Threat Intelligence and Analysis",
+            "Incident Response and Remediation",
+            "Vulnerability Management Integration"
+          ]
+        }
+      ]
+    }
+  ],
+  "images": [
+    {
+      "url": "https://images.unsplash.com/photo-1556740738-b6a63e27c4df?w=600",
+      "alt_text": "24/7 SOC team monitoring security events on multiple screens"
+    }
+  ]
+}

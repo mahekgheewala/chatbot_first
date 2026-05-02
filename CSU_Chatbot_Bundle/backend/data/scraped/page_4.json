@@ -1,0 +1,59 @@
+{
+  "url": "/about",
+  "title": "About Cybersecurity Umbrella | Cybersecurity Leadership",
+  "sections": [
+    {
+      "heading": "About IntelliTech",
+      "level": "h1",
+      "content": [
+        {
+          "type": "text",
+          "text": "IntelliTech is a leading cybersecurity solutions provider with 20+ years of experience protecting enterprises globally."
+        }
+      ]
+    },
+    {
+      "heading": "Our Mission",
+      "level": "h2",
+      "content": [
+        {
+          "type": "text",
+          "text": "To provide comprehensive cybersecurity solutions that enable businesses to operate securely and confidently in the digital age."
+        }
+      ]
+    },
+    {
+      "heading": "Company Highlights",
+      "level": "h2",
+      "content": [
+        {
+          "type": "list",
+          "items": [
+            "500+ enterprise clients globally",
+            "99.99% threat detection accuracy",
+            "400+ certified security professionals",
+            "15+ industry certifications",
+            "24/7/365 Security Operations Center",
+            "$500M+ in protected assets"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Our Team",
+      "level": "h2",
+      "content": [
+        {
+          "type": "text",
+          "text": "Industry veterans with expertise in network security, cloud security, incident response, forensics, and compliance."
+        }
+      ]
+    }
+  ],
+  "images": [
+    {
+      "url": "https://images.unsplash.com/photo-1552664730-d307ca884978?w=600",
+      "alt_text": "IntelliTech team collaborating on security strategies"
+    }
+  ]
+}

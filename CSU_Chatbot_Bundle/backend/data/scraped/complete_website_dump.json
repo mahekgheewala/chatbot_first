@@ -1,0 +1,502 @@
+{
+  "metadata": {
+    "website": "Cybersecurity Umbrella (CSU)",
+    "domain": "cybersecurityumbrella.com",
+    "description": "Secure Today. Lead Tomorrow. Trusted for Cyber Resilience in Managed Cybersecurity Services",
+    "base_url": "https://www.cybersecurityumbrella.com",
+    "scraped_at": 1775810922.5429075
+  },
+  "pages": [
+    {
+      "url": "/",
+      "title": "Cybersecurity Umbrella | Secure Today. Lead Tomorrow.",
+      "sections": [
+        {
+          "heading": "Hero Section",
+          "level": "h1",
+          "content": [
+            {
+              "type": "text",
+              "text": "Enterprise Cybersecurity Solutions for the Digital Age"
+            },
+            {
+              "type": "text",
+              "text": "Protect your organization with IntelliTech's comprehensive cybersecurity umbrella. We provide multi-layered defense strategies, advanced threat detection, and 24/7 SOC monitoring."
+            }
+          ]
+        },
+        {
+          "heading": "Core Security Services",
+          "level": "h2",
+          "content": [
+            {
+              "type": "list",
+              "items": [
+                "Vulnerability Assessment & Penetration Testing",
+                "Network Security & Intrusion Detection",
+                "Endpoint Protection & Response",
+                "Cloud Security & Data Protection",
+                "Incident Response & Forensics",
+                "Security Awareness Training"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Why Choose Cybersecurity Umbrella",
+          "level": "h2",
+          "content": [
+            {
+              "type": "text",
+              "text": "24/7 Security Operations Center (SOC) with AI-powered threat detection and response"
+            },
+            {
+              "type": "text",
+              "text": "Industry-certified security experts with average 15+ years experience"
+            },
+            {
+              "type": "text",
+              "text": "Compliance expertise: ISO 27001, NIST, GDPR, HIPAA, PCI DSS"
+            },
+            {
+              "type": "text",
+              "text": "Customized security frameworks tailored to your industry and risk profile"
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "url": "https://images.unsplash.com/photo-1550439062-2ab7090c9e0d?w=600",
+          "alt_text": "Cybersecurity network visualization with digital threat detection"
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1563206772-641cda62f4f1?w=600",
+          "alt_text": "SOC team monitoring multiple security screens in real-time"
+        }
+      ]
+    },
+    {
+      "url": "/services",
+      "title": "Cybersecurity Services | Cybersecurity Umbrella",
+      "sections": [
+        {
+          "heading": "Comprehensive Security Services",
+          "level": "h1",
+          "content": [
+            {
+              "type": "text",
+              "text": "IntelliTech provides a complete umbrella of cybersecurity services designed to protect every aspect of your digital infrastructure."
+            }
+          ]
+        },
+        {
+          "heading": "Vulnerability Management",
+          "level": "h2",
+          "content": [
+            {
+              "type": "text",
+              "text": "Continuous vulnerability scanning, assessment, and remediation. Identify and patch security weaknesses before they can be exploited."
+            },
+            {
+              "type": "list",
+              "items": [
+                "Automated vulnerability scanning",
+                "CVSS-based risk prioritization",
+                "Remediation tracking and reporting",
+                "Compliance mapping"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Penetration Testing",
+          "level": "h2",
+          "content": [
+            {
+              "type": "text",
+              "text": "Simulated cyberattacks to test your defenses. Our ethical hackers identify vulnerabilities that automated tools might miss."
+            },
+            {
+              "type": "list",
+              "items": [
+                "Web application penetration testing",
+                "Network infrastructure testing",
+                "Social engineering assessments",
+                "Physical security testing"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "24/7 Security Operations Center (SOC)",
+          "level": "h2",
+          "content": [
+            {
+              "type": "text",
+              "text": "Round-the-clock monitoring, detection, and response to security threats. Our SOC team uses advanced SIEM and AI-powered analytics."
+            },
+            {
+              "type": "list",
+              "items": [
+                "Real-time threat detection and alerting",
+                "Incident triage and escalation",
+                "Forensic analysis and investigation",
+                "Threat intelligence integration"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Incident Response",
+          "level": "h2",
+          "content": [
+            {
+              "type": "text",
+              "text": "Rapid response to security incidents with our expert incident response team available 24/7."
+            },
+            {
+              "type": "list",
+              "items": [
+                "Incident detection and containment",
+                "Root cause analysis",
+                "Forensic investigation",
+                "Recovery and remediation"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Compliance & Governance",
+          "level": "h2",
+          "content": [
+            {
+              "type": "text",
+              "text": "Help achieve and maintain compliance with major regulatory frameworks and standards."
+            },
+            {
+              "type": "list",
+              "items": [
+                "ISO 27001 implementation and audit",
+                "NIST Cybersecurity Framework",
+                "GDPR compliance consulting",
+                "HIPAA and PCI DSS guidance"
+              ]
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "url": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=600",
+          "alt_text": "Cybersecurity professional analyzing threat data on multiple monitors"
+        }
+      ]
+    },
+    {
+      "url": "/products",
+      "title": "Security Products | IntelliTech",
+      "sections": [
+        {
+          "heading": "IntelliTech Security Platform",
+          "level": "h1",
+          "content": [
+            {
+              "type": "text",
+              "text": "Unified platform for comprehensive threat detection, prevention, and response across your entire infrastructure."
+            }
+          ]
+        },
+        {
+          "heading": "Key Features",
+          "level": "h2",
+          "content": [
+            {
+              "type": "list",
+              "items": [
+                "AI-powered threat detection and prediction",
+                "Behavioral analysis and anomaly detection",
+                "Automated response workflows",
+                "Unified dashboard across all security tools",
+                "Real-time visibility into security posture",
+                "Integration with existing security infrastructure"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Endpoint Protection",
+          "level": "h2",
+          "content": [
+            {
+              "type": "text",
+              "text": "Advanced endpoint protection combining antivirus, anti-malware, and behavioral detection."
+            }
+          ]
+        },
+        {
+          "heading": "Network Security Appliance",
+          "level": "h2",
+          "content": [
+            {
+              "type": "text",
+              "text": "Next-generation firewall with threat prevention, intrusion detection/prevention, and application visibility."
+            }
+          ]
+        },
+        {
+          "heading": "Cloud Security Gateway",
+          "level": "h2",
+          "content": [
+            {
+              "type": "text",
+              "text": "Protect cloud workloads and data with real-time threat detection and DLP capabilities."
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "url": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=600",
+          "alt_text": "Cloud security infrastructure with encrypted data protection"
+        }
+      ]
+    },
+    {
+      "url": "/about",
+      "title": "About Cybersecurity Umbrella | Cybersecurity Leadership",
+      "sections": [
+        {
+          "heading": "About IntelliTech",
+          "level": "h1",
+          "content": [
+            {
+              "type": "text",
+              "text": "IntelliTech is a leading cybersecurity solutions provider with 20+ years of experience protecting enterprises globally."
+            }
+          ]
+        },
+        {
+          "heading": "Our Mission",
+          "level": "h2",
+          "content": [
+            {
+              "type": "text",
+              "text": "To provide comprehensive cybersecurity solutions that enable businesses to operate securely and confidently in the digital age."
+            }
+          ]
+        },
+        {
+          "heading": "Company Highlights",
+          "level": "h2",
+          "content": [
+            {
+              "type": "list",
+              "items": [
+                "500+ enterprise clients globally",
+                "99.99% threat detection accuracy",
+                "400+ certified security professionals",
+                "15+ industry certifications",
+                "24/7/365 Security Operations Center",
+                "$500M+ in protected assets"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Our Team",
+          "level": "h2",
+          "content": [
+            {
+              "type": "text",
+              "text": "Industry veterans with expertise in network security, cloud security, incident response, forensics, and compliance."
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "url": "https://images.unsplash.com/photo-1552664730-d307ca884978?w=600",
+          "alt_text": "IntelliTech team collaborating on security strategies"
+        }
+      ]
+    },
+    {
+      "url": "/portfolio",
+      "title": "Case Studies | IntelliTech Security Solutions",
+      "sections": [
+        {
+          "heading": "Customer Success Stories",
+          "level": "h1",
+          "content": [
+            {
+              "type": "text",
+              "text": "See how IntelliTech has helped organizations strengthen their security posture and achieve compliance."
+            }
+          ]
+        },
+        {
+          "heading": "Case Study: Financial Services Incident Response",
+          "level": "h2",
+          "content": [
+            {
+              "type": "text",
+              "text": "Organization: Fortune 500 Financial Institution"
+            },
+            {
+              "type": "text",
+              "text": "Challenge: Detected suspicious activity on critical systems, needed rapid investigation and containment."
+            },
+            {
+              "type": "text",
+              "text": "Solution: IntelliTech's incident response team conducted 24-hour forensic investigation, contained breach, and implemented preventive measures."
+            },
+            {
+              "type": "text",
+              "text": "Result: Breach contained within 4 hours, zero data loss, regulatory compliance maintained."
+            }
+          ]
+        },
+        {
+          "heading": "Case Study: Healthcare Cloud Migration Security",
+          "level": "h2",
+          "content": [
+            {
+              "type": "text",
+              "text": "Organization: Large healthcare provider"
+            },
+            {
+              "type": "text",
+              "text": "Challenge: Migrating patient data to cloud while maintaining HIPAA compliance."
+            },
+            {
+              "type": "text",
+              "text": "Solution: IntelliTech designed and implemented comprehensive cloud security architecture with encryption, access controls, and monitoring."
+            },
+            {
+              "type": "text",
+              "text": "Result: Successful migration with 100% data protection, HIPAA certification achieved."
+            }
+          ]
+        }
+      ],
+      "images": []
+    },
+    {
+      "url": "/contact",
+      "title": "Contact IntelliTech | Get Your Security Assessment",
+      "sections": [
+        {
+          "heading": "Contact IntelliTech",
+          "level": "h1",
+          "content": [
+            {
+              "type": "text",
+              "text": "Ready to strengthen your security? Contact our security experts today for a free assessment."
+            }
+          ]
+        },
+        {
+          "heading": "Contact Information",
+          "level": "h2",
+          "content": [
+            {
+              "type": "list",
+              "items": [
+                "Phone: +1 (800) 123-4567",
+                "Email: security@intellitech.com",
+                "Address: 123 Security Plaza, Tech City, TC 12345",
+                "SOC Support: +1 (800) 987-6543",
+                "Emergency Hotline: +1 (800) 911-2022"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Send us a Message",
+          "level": "h2",
+          "content": [
+            {
+              "type": "text",
+              "text": "Our team will respond to your inquiry within 24 hours. Include details about your security requirements."
+            }
+          ]
+        }
+      ],
+      "images": []
+    },
+    {
+      "url": "/cyber-soc",
+      "title": "24/7 Cyber SOC | IntelliTech Security Operations",
+      "sections": [
+        {
+          "heading": "IntelliTech Cyber SOC",
+          "level": "h1",
+          "content": [
+            {
+              "type": "text",
+              "text": "Enterprise-grade Security Operations Center providing 24/7/365 threat monitoring, detection, and response."
+            }
+          ]
+        },
+        {
+          "heading": "SOC Capabilities",
+          "level": "h2",
+          "content": [
+            {
+              "type": "list",
+              "items": [
+                "Real-time SIEM monitoring and alerting",
+                "AI-powered threat detection and correlation",
+                "Automated incident triage and escalation",
+                "Threat intelligence integration",
+                "Forensic analysis and investigation",
+                "Compliance reporting and dashboards"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Our SOC Team",
+          "level": "h2",
+          "content": [
+            {
+              "type": "text",
+              "text": "Staffed 24/7 with certified analysts (GCIH, CEH, OSCP, CISSP qualified)"
+            },
+            {
+              "type": "text",
+              "text": "Average response time: < 5 minutes for critical alerts"
+            },
+            {
+              "type": "text",
+              "text": "Threat hunting team for proactive threat discovery"
+            }
+          ]
+        },
+        {
+          "heading": "SOC Services",
+          "level": "h2",
+          "content": [
+            {
+              "type": "list",
+              "items": [
+                "Managed Detection and Response (MDR)",
+                "Security Information and Event Management (SIEM)",
+                "Threat Intelligence and Analysis",
+                "Incident Response and Remediation",
+                "Vulnerability Management Integration"
+              ]
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "url": "https://images.unsplash.com/photo-1556740738-b6a63e27c4df?w=600",
+          "alt_text": "24/7 SOC team monitoring security events on multiple screens"
+        }
+      ]
+    }
+  ]
+}

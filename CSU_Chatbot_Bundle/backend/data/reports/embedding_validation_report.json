@@ -1,0 +1,50 @@
+{
+  "timestamp": "2026-01-06T17:27:20.770282",
+  "overall_status": "PASS",
+  "total_checks": 5,
+  "passed_checks": 5,
+  "checks": {
+    "normalization": {
+      "status": "PASS",
+      "already_normalized": 28,
+      "newly_normalized": 0,
+      "total_chunks": 28
+    },
+    "dimension_check": {
+      "status": "PASS",
+      "expected_dimension": 384,
+      "unique_dimensions_found": [
+        384
+      ],
+      "total_issues": 0
+    },
+    "value_check": {
+      "status": "PASS",
+      "nan_count": 0,
+      "inf_count": 0,
+      "average_magnitude": 1.0000000054677878,
+      "magnitude_range": [
+        0.9999999278213175,
+        1.0000000956796051
+      ],
+      "total_issues": 0
+    },
+    "completeness_check": {
+      "status": "PASS",
+      "chunks_with_embeddings": 28,
+      "total_chunks": 28,
+      "coverage": "100.0%"
+    },
+    "similarity_test": {
+      "status": "PASS",
+      "same_page_pairs_tested": 3,
+      "different_page_pairs_tested": 3,
+      "avg_same_page_similarity": 0.708873913029452,
+      "notes": "Similarity test completed successfully"
+    }
+  },
+  "total_issues": 0,
+  "issues": [],
+  "total_warnings": 0,
+  "warnings": []
+}
